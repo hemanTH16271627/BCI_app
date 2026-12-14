@@ -23,13 +23,15 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Verify or Install Chrome for Selenium
+      - name: Verify Chrome for Selenium
         run: |
           if ! command -v google-chrome >/dev/null 2>&1; then
+            wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
             sudo apt-get update -qq
-            sudo apt-get install -y -qq chromium-browser || sudo apt-get install -y -qq chromium
+            sudo apt-get install -y -qq ./google-chrome-stable_current_amd64.deb
+            rm -f google-chrome-stable_current_amd64.deb
           fi
-          google-chrome --version || chromium-browser --version || chromium --version
+          google-chrome --version
 
       - name: Install Backend, Web & Selenium Dependencies
         run: |
