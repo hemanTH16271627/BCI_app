@@ -7,34 +7,50 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   selenium-web-e2e:
     name: 1. Selenium Web E2E Tests (300+ Cases)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
 
+      - name: Setup Chrome for Selenium
+        uses: browser-actions/setup-chrome@v1
+
       - name: Install Backend, Web & Selenium Dependencies
         run: |
-          npm --prefix backend install
-          npm --prefix web install
-          npm --prefix selenium-tests install
+          npm --prefix backend install --no-audit --no-fund
+          npm --prefix web install --no-audit --no-fund
+          npm --prefix selenium-tests install --no-audit --no-fund
 
-      - name: Start Backend & Web Dev Servers
+      - name: Start Backend & Web Servers
         run: |
           npm --prefix backend run build
           nohup node backend/dist/server.js > backend.log 2>&1 &
           nohup npm --prefix web run dev -- --port 3000 > web.log 2>&1 &
-          for i in $(seq 1 30); do
+          READY=0
+          for i in $(seq 1 40); do
             if curl -sf http://localhost:3000/api/health > /dev/null; then
               echo "Backend + Web ready"
+              READY=1
               break
             fi
             sleep 1
           done
+          if [ "$READY" -ne 1 ]; then
+            cat backend.log || true
+            cat web.log || true
+            exit 1
+          fi
 
       - name: Run Selenium E2E Suite
         env:
@@ -47,19 +63,23 @@ jobs:
         with:
           name: selenium-excel-report
           path: selenium-tests/reports/*.xlsx
+          if-no-files-found: warn
           retention-days: 30
 
   appium-mobile-e2e:
     name: 2. Appium Mobile E2E Tests (300+ Cases)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
 
       - name: Install Appium Test Dependencies
-        run: npm --prefix appium-tests install
+        run: npm --prefix appium-tests install --no-audit --no-fund
 
       - name: Run Appium Mobile E2E Suite
         run: npm --prefix appium-tests test
@@ -70,37 +90,48 @@ jobs:
         with:
           name: appium-excel-report
           path: appium-tests/reports/*.xlsx
+          if-no-files-found: warn
           retention-days: 30
 
   security-dast-sast:
     name: 3. Security SAST, Dependency & DAST Audit
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Install Backend & Audit Dependencies
+      - name: Install Backend & Security Audit Dependencies
         run: |
-          npm --prefix backend install
-          npm --prefix selenium-tests install
+          npm --prefix backend install --no-audit --no-fund
+          npm --prefix security-audit install --no-audit --no-fund
 
       - name: Start Backend API Server
         run: |
           npm --prefix backend run build
           nohup node backend/dist/server.js > backend.log 2>&1 &
-          for i in $(seq 1 20); do
+          READY=0
+          for i in $(seq 1 30); do
             if curl -sf http://localhost:5000/api/health > /dev/null; then
+              echo "Backend ready"
+              READY=1
               break
             fi
             sleep 1
           done
+          if [ "$READY" -ne 1 ]; then
+            cat backend.log || true
+            exit 1
+          fi
 
       - name: Run Security Audit & Generate Excel Reports
         env:
           TARGET_URL: http://localhost:5000
-        run: node security-audit/run-security-audit.js
+        run: npm --prefix security-audit run audit
 
       - name: Upload Security Excel Reports
         uses: actions/upload-artifact@v4
@@ -110,39 +141,50 @@ jobs:
           path: |
             Vulnerability Test Results/*.xlsx
             Vulnerability Test Results/*.md
+          if-no-files-found: warn
           retention-days: 30
 
   baseline-load-test:
     name: 4. Baseline Load Test (100 VUs / 1 Min)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
 
       - name: Install Backend & Load Test Dependencies
         run: |
-          npm --prefix backend install
-          npm --prefix selenium-tests install
+          npm --prefix backend install --no-audit --no-fund
+          npm --prefix load-tests install --no-audit --no-fund
 
       - name: Start Backend API Server
         run: |
           npm --prefix backend run build
           nohup node backend/dist/server.js > backend.log 2>&1 &
-          for i in $(seq 1 20); do
+          READY=0
+          for i in $(seq 1 30); do
             if curl -sf http://localhost:5000/api/health > /dev/null; then
+              echo "Backend ready"
+              READY=1
               break
             fi
             sleep 1
           done
+          if [ "$READY" -ne 1 ]; then
+            cat backend.log || true
+            exit 1
+          fi
 
       - name: Run 100 VU / 60s Baseline Load Test
         env:
           TARGET_URL: http://localhost:5000
           VUS: '100'
           DURATION_SEC: '60'
-        run: node load-tests/baseline-load-test.js
+        run: npm --prefix load-tests test
 
       - name: Upload Load Test Excel Report
         uses: actions/upload-artifact@v4
@@ -150,6 +192,7 @@ jobs:
         with:
           name: load-test-excel-report
           path: load-tests/reports/*.xlsx
+          if-no-files-found: warn
           retention-days: 30
 
   bundle-all-excel-reports:
@@ -168,4 +211,5 @@ jobs:
         with:
           name: tieup-all-4-test-excel-reports
           path: all-reports/**/*.xlsx
+          if-no-files-found: warn
           retention-days: 30

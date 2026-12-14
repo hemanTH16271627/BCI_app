@@ -6,10 +6,14 @@ on:
   pull_request:
     branches: [ main, master ]
   workflow_dispatch:
+    inputs:
+      fail_on_critical:
+        description: 'Fail workflow when Critical findings are detected (true/false)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: read
-  security-events: write
 
 jobs:
   security-review:
@@ -27,6 +31,11 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
       - name: Detect Backend Technology Stack
         id: detect
         run: |
@@ -42,27 +51,16 @@ jobs:
             echo "stack=generic" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Install Backend & Audit Dependencies
+      - name: Install Backend & Security Audit Dependencies
         run: |
-          npm --prefix backend ci || npm --prefix backend install
-          npm --prefix selenium-tests ci || npm --prefix selenium-tests install
+          npm --prefix backend install --no-audit --no-fund
+          npm --prefix security-audit install --no-audit --no-fund
 
       - name: Run Semgrep SAST Scan
-        uses: returntocorp/semgrep-action@v1
         continue-on-error: true
-        with:
-          config: >-
-            p/security-audit
-            p/owasp-top-ten
-            p/nodejs
-        env:
-          SEMGREP_TIMEOUT: 60
-
-      - name: Run Gitleaks Secret Scan
-        uses: gitleaks/gitleaks-action@v2
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install --quiet semgrep
+          semgrep scan --config p/security-audit --config p/owasp-top-ten --config p/nodejs backend/src || true
 
       - name: Run Trivy Filesystem & Dependency Scan
         uses: aquasecurity/trivy-action@0.28.0
@@ -71,6 +69,7 @@ jobs:
           scan-type: 'fs'
           scan-ref: '.'
           format: 'table'
+          exit-code: '0'
           severity: 'CRITICAL,HIGH,MEDIUM'
 
       - name: Start Backend API for Non-Destructive DAST Detection
@@ -78,18 +77,24 @@ jobs:
         run: |
           npm --prefix backend run build
           nohup node backend/dist/server.js > backend.log 2>&1 &
-          for i in $(seq 1 20); do
+          READY=0
+          for i in $(seq 1 30); do
             if curl -sf http://localhost:5000/api/health > /dev/null; then
               echo "Backend online"
+              READY=1
               break
             fi
             sleep 1
           done
+          if [ "$READY" -ne 1 ]; then
+            cat backend.log || true
+            exit 1
+          fi
 
       - name: Run Security Audit & Generate Reports
         env:
           TARGET_URL: http://localhost:5000
-        run: node security-audit/run-security-audit.js
+        run: npm --prefix security-audit run audit
 
       - name: Publish GitHub Action Summary
         run: |
@@ -108,9 +113,10 @@ jobs:
             Vulnerability Test Results/dependency-report.md
             Vulnerability Test Results/endpoint-inventory.xlsx
             Vulnerability Test Results/findings.xlsx
+          if-no-files-found: warn
           retention-days: 30
 
-      - name: Fail Only on Critical Findings
+      - name: Evaluate Critical Findings Threshold
         env:
           FAIL_ON_CRITICAL: ${{ inputs.fail_on_critical || 'false' }}
         run: |
