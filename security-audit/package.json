@@ -1,0 +1,12 @@
+{
+  "name": "tieup-security-audit",
+  "version": "1.0.0",
+  "description": "Defensive SAST, API Discovery, Dependency Audit, and Non-Destructive DAST report generator for TieUP Backend",
+  "main": "run-security-audit.js",
+  "scripts": {
+    "audit": "node run-security-audit.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

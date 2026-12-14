@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment secrets (NEVER commit real keys/passwords)
+.env
+*.env
+!.env.example
+backend/.env
+web/.env
+
+# Build outputs
+dist/
+build/
+android/.gradle/
+android/app/build/
+android/local.properties
+android/tools/
+mobile/.expo/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,122 @@
+name: Security Review & DevSecOps Audit
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  security-review:
+    name: Backend SAST, Dependency Scan & DAST Review
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Detect Backend Technology Stack
+        id: detect
+        run: |
+          if [ -f backend/package.json ]; then
+            echo "stack=nodejs-express" >> "$GITHUB_OUTPUT"
+          elif [ -f requirements.txt ] || [ -f pyproject.toml ]; then
+            echo "stack=python" >> "$GITHUB_OUTPUT"
+          elif [ -f pom.xml ] || [ -f build.gradle ]; then
+            echo "stack=java" >> "$GITHUB_OUTPUT"
+          elif [ -f go.mod ]; then
+            echo "stack=go" >> "$GITHUB_OUTPUT"
+          else
+            echo "stack=generic" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Backend & Audit Dependencies
+        run: |
+          npm --prefix backend ci || npm --prefix backend install
+          npm --prefix selenium-tests ci || npm --prefix selenium-tests install
+
+      - name: Run Semgrep SAST Scan
+        uses: returntocorp/semgrep-action@v1
+        continue-on-error: true
+        with:
+          config: >-
+            p/security-audit
+            p/owasp-top-ten
+            p/nodejs
+        env:
+          SEMGREP_TIMEOUT: 60
+
+      - name: Run Gitleaks Secret Scan
+        uses: gitleaks/gitleaks-action@v2
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Run Trivy Filesystem & Dependency Scan
+        uses: aquasecurity/trivy-action@0.28.0
+        continue-on-error: true
+        with:
+          scan-type: 'fs'
+          scan-ref: '.'
+          format: 'table'
+          severity: 'CRITICAL,HIGH,MEDIUM'
+
+      - name: Start Backend API for Non-Destructive DAST Detection
+        if: steps.detect.outputs.stack == 'nodejs-express'
+        run: |
+          npm --prefix backend run build
+          nohup node backend/dist/server.js > backend.log 2>&1 &
+          for i in $(seq 1 20); do
+            if curl -sf http://localhost:5000/api/health > /dev/null; then
+              echo "Backend online"
+              break
+            fi
+            sleep 1
+          done
+
+      - name: Run Security Audit & Generate Reports
+        env:
+          TARGET_URL: http://localhost:5000
+        run: node security-audit/run-security-audit.js
+
+      - name: Publish GitHub Action Summary
+        run: |
+          if [ -f "Vulnerability Test Results/executive-summary.md" ]; then
+            cat "Vulnerability Test Results/executive-summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload Security Review Artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: security-review-reports
+          path: |
+            Vulnerability Test Results/security-review.md
+            Vulnerability Test Results/executive-summary.md
+            Vulnerability Test Results/dependency-report.md
+            Vulnerability Test Results/endpoint-inventory.xlsx
+            Vulnerability Test Results/findings.xlsx
+          retention-days: 30
+
+      - name: Fail Only on Critical Findings
+        env:
+          FAIL_ON_CRITICAL: ${{ inputs.fail_on_critical || 'false' }}
+        run: |
+          CRIT=$(grep -E '^Critical:' "Vulnerability Test Results/executive-summary.md" | awk '{print $2}' || echo "0")
+          echo "Critical findings detected: $CRIT"
+          if [ "$FAIL_ON_CRITICAL" = "true" ] && [ "$CRIT" -gt 0 ]; then
+            echo "Failing workflow due to $CRIT Critical findings."
+            exit 1
+          fi

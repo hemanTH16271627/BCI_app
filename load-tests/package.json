@@ -1,0 +1,12 @@
+{
+  "name": "tieup-load-tests",
+  "version": "1.0.0",
+  "description": "100 VU / 1-minute Baseline Load Test runner with Excel reporting",
+  "main": "baseline-load-test.js",
+  "scripts": {
+    "test": "node baseline-load-test.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

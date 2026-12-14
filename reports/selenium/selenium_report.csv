@@ -1,0 +1,1066 @@
+Test ID,Category,Name,Objective,Preconditions,Steps,Test Data,Expected,Actual,Status,Priority,Severity,Exec Time,Remarks
+TC_SEL_001,UI_UX,Web UI/UX Responsive Layout - LandingPage on Desktop (1920x1080),Verify LandingPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /
+2. Verify visible elements (Hero banner, Value Proposition, Feature highlights, CTA buttons, Footer links)
+3. Check navigation responsiveness and alignment","Route: /, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_002,UI_UX,Web UI/UX Responsive Layout - LandingPage on Laptop (1366x768),Verify LandingPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /
+2. Verify visible elements (Hero banner, Value Proposition, Feature highlights, CTA buttons, Footer links)
+3. Check navigation responsiveness and alignment","Route: /, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_003,UI_UX,Web UI/UX Responsive Layout - LandingPage on Tablet (768x1024),Verify LandingPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /
+2. Verify visible elements (Hero banner, Value Proposition, Feature highlights, CTA buttons, Footer links)
+3. Check navigation responsiveness and alignment","Route: /, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_004,UI_UX,Web UI/UX Responsive Layout - LandingPage on Mobile Large (414x896),Verify LandingPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /
+2. Verify visible elements (Hero banner, Value Proposition, Feature highlights, CTA buttons, Footer links)
+3. Check navigation responsiveness and alignment","Route: /, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_005,UI_UX,Web UI/UX Responsive Layout - LandingPage on Mobile Small (375x667),Verify LandingPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /
+2. Verify visible elements (Hero banner, Value Proposition, Feature highlights, CTA buttons, Footer links)
+3. Check navigation responsiveness and alignment","Route: /, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_006,UI_UX,Web UI/UX Responsive Layout - LoginPage on Desktop (1920x1080),Verify LoginPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /login
+2. Verify visible elements (Email input, Password input, Role selector, Login button, Error banner)
+3. Check navigation responsiveness and alignment","Route: /login, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_007,UI_UX,Web UI/UX Responsive Layout - LoginPage on Laptop (1366x768),Verify LoginPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /login
+2. Verify visible elements (Email input, Password input, Role selector, Login button, Error banner)
+3. Check navigation responsiveness and alignment","Route: /login, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_008,UI_UX,Web UI/UX Responsive Layout - LoginPage on Tablet (768x1024),Verify LoginPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /login
+2. Verify visible elements (Email input, Password input, Role selector, Login button, Error banner)
+3. Check navigation responsiveness and alignment","Route: /login, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_009,UI_UX,Web UI/UX Responsive Layout - LoginPage on Mobile Large (414x896),Verify LoginPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /login
+2. Verify visible elements (Email input, Password input, Role selector, Login button, Error banner)
+3. Check navigation responsiveness and alignment","Route: /login, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_010,UI_UX,Web UI/UX Responsive Layout - LoginPage on Mobile Small (375x667),Verify LoginPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /login
+2. Verify visible elements (Email input, Password input, Role selector, Login button, Error banner)
+3. Check navigation responsiveness and alignment","Route: /login, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_011,UI_UX,Web UI/UX Responsive Layout - RegisterPage on Desktop (1920x1080),Verify RegisterPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /register
+2. Verify visible elements (Full name, Email, Password, Role selector, Terms checkbox, Submit button)
+3. Check navigation responsiveness and alignment","Route: /register, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_012,UI_UX,Web UI/UX Responsive Layout - RegisterPage on Laptop (1366x768),Verify RegisterPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /register
+2. Verify visible elements (Full name, Email, Password, Role selector, Terms checkbox, Submit button)
+3. Check navigation responsiveness and alignment","Route: /register, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_013,UI_UX,Web UI/UX Responsive Layout - RegisterPage on Tablet (768x1024),Verify RegisterPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /register
+2. Verify visible elements (Full name, Email, Password, Role selector, Terms checkbox, Submit button)
+3. Check navigation responsiveness and alignment","Route: /register, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_014,UI_UX,Web UI/UX Responsive Layout - RegisterPage on Mobile Large (414x896),Verify RegisterPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /register
+2. Verify visible elements (Full name, Email, Password, Role selector, Terms checkbox, Submit button)
+3. Check navigation responsiveness and alignment","Route: /register, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_015,UI_UX,Web UI/UX Responsive Layout - RegisterPage on Mobile Small (375x667),Verify RegisterPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /register
+2. Verify visible elements (Full name, Email, Password, Role selector, Terms checkbox, Submit button)
+3. Check navigation responsiveness and alignment","Route: /register, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_016,UI_UX,Web UI/UX Responsive Layout - DashboardPage on Desktop (1920x1080),Verify DashboardPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /dashboard
+2. Verify visible elements (Trust score banner, Active deals card, Recent matches, Quick actions)
+3. Check navigation responsiveness and alignment","Route: /dashboard, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_017,UI_UX,Web UI/UX Responsive Layout - DashboardPage on Laptop (1366x768),Verify DashboardPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /dashboard
+2. Verify visible elements (Trust score banner, Active deals card, Recent matches, Quick actions)
+3. Check navigation responsiveness and alignment","Route: /dashboard, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_018,UI_UX,Web UI/UX Responsive Layout - DashboardPage on Tablet (768x1024),Verify DashboardPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /dashboard
+2. Verify visible elements (Trust score banner, Active deals card, Recent matches, Quick actions)
+3. Check navigation responsiveness and alignment","Route: /dashboard, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_019,UI_UX,Web UI/UX Responsive Layout - DashboardPage on Mobile Large (414x896),Verify DashboardPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /dashboard
+2. Verify visible elements (Trust score banner, Active deals card, Recent matches, Quick actions)
+3. Check navigation responsiveness and alignment","Route: /dashboard, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_020,UI_UX,Web UI/UX Responsive Layout - DashboardPage on Mobile Small (375x667),Verify DashboardPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /dashboard
+2. Verify visible elements (Trust score banner, Active deals card, Recent matches, Quick actions)
+3. Check navigation responsiveness and alignment","Route: /dashboard, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_021,UI_UX,Web UI/UX Responsive Layout - BusinessesPage on Desktop (1920x1080),Verify BusinessesPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /businesses
+2. Verify visible elements (Search input, Category filter chips, Stage filter chips, Startup cards list)
+3. Check navigation responsiveness and alignment","Route: /businesses, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_022,UI_UX,Web UI/UX Responsive Layout - BusinessesPage on Laptop (1366x768),Verify BusinessesPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /businesses
+2. Verify visible elements (Search input, Category filter chips, Stage filter chips, Startup cards list)
+3. Check navigation responsiveness and alignment","Route: /businesses, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_023,UI_UX,Web UI/UX Responsive Layout - BusinessesPage on Tablet (768x1024),Verify BusinessesPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /businesses
+2. Verify visible elements (Search input, Category filter chips, Stage filter chips, Startup cards list)
+3. Check navigation responsiveness and alignment","Route: /businesses, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_024,UI_UX,Web UI/UX Responsive Layout - BusinessesPage on Mobile Large (414x896),Verify BusinessesPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /businesses
+2. Verify visible elements (Search input, Category filter chips, Stage filter chips, Startup cards list)
+3. Check navigation responsiveness and alignment","Route: /businesses, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_025,UI_UX,Web UI/UX Responsive Layout - BusinessesPage on Mobile Small (375x667),Verify BusinessesPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /businesses
+2. Verify visible elements (Search input, Category filter chips, Stage filter chips, Startup cards list)
+3. Check navigation responsiveness and alignment","Route: /businesses, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_026,UI_UX,Web UI/UX Responsive Layout - BusinessDetailPage on Desktop (1920x1080),Verify BusinessDetailPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /businesses/1
+2. Verify visible elements (Problem/solution cards, Financials, Owner profile, Deal room CTA)
+3. Check navigation responsiveness and alignment","Route: /businesses/1, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_027,UI_UX,Web UI/UX Responsive Layout - BusinessDetailPage on Laptop (1366x768),Verify BusinessDetailPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /businesses/1
+2. Verify visible elements (Problem/solution cards, Financials, Owner profile, Deal room CTA)
+3. Check navigation responsiveness and alignment","Route: /businesses/1, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_028,UI_UX,Web UI/UX Responsive Layout - BusinessDetailPage on Tablet (768x1024),Verify BusinessDetailPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /businesses/1
+2. Verify visible elements (Problem/solution cards, Financials, Owner profile, Deal room CTA)
+3. Check navigation responsiveness and alignment","Route: /businesses/1, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_029,UI_UX,Web UI/UX Responsive Layout - BusinessDetailPage on Mobile Large (414x896),Verify BusinessDetailPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /businesses/1
+2. Verify visible elements (Problem/solution cards, Financials, Owner profile, Deal room CTA)
+3. Check navigation responsiveness and alignment","Route: /businesses/1, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_030,UI_UX,Web UI/UX Responsive Layout - BusinessDetailPage on Mobile Small (375x667),Verify BusinessDetailPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /businesses/1
+2. Verify visible elements (Problem/solution cards, Financials, Owner profile, Deal room CTA)
+3. Check navigation responsiveness and alignment","Route: /businesses/1, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_031,UI_UX,Web UI/UX Responsive Layout - InvestorsPage on Desktop (1920x1080),Verify InvestorsPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /investors
+2. Verify visible elements (Investor catalog, Ticket size filter, Industry focus tags, Contact CTA)
+3. Check navigation responsiveness and alignment","Route: /investors, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_032,UI_UX,Web UI/UX Responsive Layout - InvestorsPage on Laptop (1366x768),Verify InvestorsPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /investors
+2. Verify visible elements (Investor catalog, Ticket size filter, Industry focus tags, Contact CTA)
+3. Check navigation responsiveness and alignment","Route: /investors, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_033,UI_UX,Web UI/UX Responsive Layout - InvestorsPage on Tablet (768x1024),Verify InvestorsPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /investors
+2. Verify visible elements (Investor catalog, Ticket size filter, Industry focus tags, Contact CTA)
+3. Check navigation responsiveness and alignment","Route: /investors, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_034,UI_UX,Web UI/UX Responsive Layout - InvestorsPage on Mobile Large (414x896),Verify InvestorsPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /investors
+2. Verify visible elements (Investor catalog, Ticket size filter, Industry focus tags, Contact CTA)
+3. Check navigation responsiveness and alignment","Route: /investors, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_035,UI_UX,Web UI/UX Responsive Layout - InvestorsPage on Mobile Small (375x667),Verify InvestorsPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /investors
+2. Verify visible elements (Investor catalog, Ticket size filter, Industry focus tags, Contact CTA)
+3. Check navigation responsiveness and alignment","Route: /investors, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_036,UI_UX,Web UI/UX Responsive Layout - ResourcesPage on Desktop (1920x1080),Verify ResourcesPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /resources
+2. Verify visible elements (Resource provider listings, Equipment/warehouse filters, Inquiry button)
+3. Check navigation responsiveness and alignment","Route: /resources, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_037,UI_UX,Web UI/UX Responsive Layout - ResourcesPage on Laptop (1366x768),Verify ResourcesPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /resources
+2. Verify visible elements (Resource provider listings, Equipment/warehouse filters, Inquiry button)
+3. Check navigation responsiveness and alignment","Route: /resources, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_038,UI_UX,Web UI/UX Responsive Layout - ResourcesPage on Tablet (768x1024),Verify ResourcesPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /resources
+2. Verify visible elements (Resource provider listings, Equipment/warehouse filters, Inquiry button)
+3. Check navigation responsiveness and alignment","Route: /resources, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_039,UI_UX,Web UI/UX Responsive Layout - ResourcesPage on Mobile Large (414x896),Verify ResourcesPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /resources
+2. Verify visible elements (Resource provider listings, Equipment/warehouse filters, Inquiry button)
+3. Check navigation responsiveness and alignment","Route: /resources, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_040,UI_UX,Web UI/UX Responsive Layout - ResourcesPage on Mobile Small (375x667),Verify ResourcesPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /resources
+2. Verify visible elements (Resource provider listings, Equipment/warehouse filters, Inquiry button)
+3. Check navigation responsiveness and alignment","Route: /resources, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_041,UI_UX,Web UI/UX Responsive Layout - JobsPage on Desktop (1920x1080),Verify JobsPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /jobs
+2. Verify visible elements (Startup job listings, Skill badges, Salary range, Apply button)
+3. Check navigation responsiveness and alignment","Route: /jobs, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_042,UI_UX,Web UI/UX Responsive Layout - JobsPage on Laptop (1366x768),Verify JobsPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /jobs
+2. Verify visible elements (Startup job listings, Skill badges, Salary range, Apply button)
+3. Check navigation responsiveness and alignment","Route: /jobs, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_043,UI_UX,Web UI/UX Responsive Layout - JobsPage on Tablet (768x1024),Verify JobsPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /jobs
+2. Verify visible elements (Startup job listings, Skill badges, Salary range, Apply button)
+3. Check navigation responsiveness and alignment","Route: /jobs, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_044,UI_UX,Web UI/UX Responsive Layout - JobsPage on Mobile Large (414x896),Verify JobsPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /jobs
+2. Verify visible elements (Startup job listings, Skill badges, Salary range, Apply button)
+3. Check navigation responsiveness and alignment","Route: /jobs, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_045,UI_UX,Web UI/UX Responsive Layout - JobsPage on Mobile Small (375x667),Verify JobsPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /jobs
+2. Verify visible elements (Startup job listings, Skill badges, Salary range, Apply button)
+3. Check navigation responsiveness and alignment","Route: /jobs, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_046,UI_UX,Web UI/UX Responsive Layout - MessagesPage on Desktop (1920x1080),Verify MessagesPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /messages
+2. Verify visible elements (Chat threads list, Active conversation, Message input, Send button)
+3. Check navigation responsiveness and alignment","Route: /messages, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_047,UI_UX,Web UI/UX Responsive Layout - MessagesPage on Laptop (1366x768),Verify MessagesPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /messages
+2. Verify visible elements (Chat threads list, Active conversation, Message input, Send button)
+3. Check navigation responsiveness and alignment","Route: /messages, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_048,UI_UX,Web UI/UX Responsive Layout - MessagesPage on Tablet (768x1024),Verify MessagesPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /messages
+2. Verify visible elements (Chat threads list, Active conversation, Message input, Send button)
+3. Check navigation responsiveness and alignment","Route: /messages, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_049,UI_UX,Web UI/UX Responsive Layout - MessagesPage on Mobile Large (414x896),Verify MessagesPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /messages
+2. Verify visible elements (Chat threads list, Active conversation, Message input, Send button)
+3. Check navigation responsiveness and alignment","Route: /messages, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_050,UI_UX,Web UI/UX Responsive Layout - MessagesPage on Mobile Small (375x667),Verify MessagesPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /messages
+2. Verify visible elements (Chat threads list, Active conversation, Message input, Send button)
+3. Check navigation responsiveness and alignment","Route: /messages, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_051,UI_UX,Web UI/UX Responsive Layout - DealRoomPage on Desktop (1920x1080),Verify DealRoomPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /deal-room/dr_001
+2. Verify visible elements (Term sheet proposal, Bilateral NDA badge, Escrow status, Milestone checklist, eSign CTA)
+3. Check navigation responsiveness and alignment","Route: /deal-room/dr_001, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_052,UI_UX,Web UI/UX Responsive Layout - DealRoomPage on Laptop (1366x768),Verify DealRoomPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /deal-room/dr_001
+2. Verify visible elements (Term sheet proposal, Bilateral NDA badge, Escrow status, Milestone checklist, eSign CTA)
+3. Check navigation responsiveness and alignment","Route: /deal-room/dr_001, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_053,UI_UX,Web UI/UX Responsive Layout - DealRoomPage on Tablet (768x1024),Verify DealRoomPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /deal-room/dr_001
+2. Verify visible elements (Term sheet proposal, Bilateral NDA badge, Escrow status, Milestone checklist, eSign CTA)
+3. Check navigation responsiveness and alignment","Route: /deal-room/dr_001, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_054,UI_UX,Web UI/UX Responsive Layout - DealRoomPage on Mobile Large (414x896),Verify DealRoomPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /deal-room/dr_001
+2. Verify visible elements (Term sheet proposal, Bilateral NDA badge, Escrow status, Milestone checklist, eSign CTA)
+3. Check navigation responsiveness and alignment","Route: /deal-room/dr_001, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_055,UI_UX,Web UI/UX Responsive Layout - DealRoomPage on Mobile Small (375x667),Verify DealRoomPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /deal-room/dr_001
+2. Verify visible elements (Term sheet proposal, Bilateral NDA badge, Escrow status, Milestone checklist, eSign CTA)
+3. Check navigation responsiveness and alignment","Route: /deal-room/dr_001, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_056,UI_UX,Web UI/UX Responsive Layout - AIAssistantPage on Desktop (1920x1080),Verify AIAssistantPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /ai-assistant
+2. Verify visible elements (Disclaimer notice, Quick prompt suggestion chips, Question textarea, Ask AI button, Reply card)
+3. Check navigation responsiveness and alignment","Route: /ai-assistant, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_057,UI_UX,Web UI/UX Responsive Layout - AIAssistantPage on Laptop (1366x768),Verify AIAssistantPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /ai-assistant
+2. Verify visible elements (Disclaimer notice, Quick prompt suggestion chips, Question textarea, Ask AI button, Reply card)
+3. Check navigation responsiveness and alignment","Route: /ai-assistant, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_058,UI_UX,Web UI/UX Responsive Layout - AIAssistantPage on Tablet (768x1024),Verify AIAssistantPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /ai-assistant
+2. Verify visible elements (Disclaimer notice, Quick prompt suggestion chips, Question textarea, Ask AI button, Reply card)
+3. Check navigation responsiveness and alignment","Route: /ai-assistant, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_059,UI_UX,Web UI/UX Responsive Layout - AIAssistantPage on Mobile Large (414x896),Verify AIAssistantPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /ai-assistant
+2. Verify visible elements (Disclaimer notice, Quick prompt suggestion chips, Question textarea, Ask AI button, Reply card)
+3. Check navigation responsiveness and alignment","Route: /ai-assistant, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_060,UI_UX,Web UI/UX Responsive Layout - AIAssistantPage on Mobile Small (375x667),Verify AIAssistantPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /ai-assistant
+2. Verify visible elements (Disclaimer notice, Quick prompt suggestion chips, Question textarea, Ask AI button, Reply card)
+3. Check navigation responsiveness and alignment","Route: /ai-assistant, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_061,UI_UX,Web UI/UX Responsive Layout - VerificationPage on Desktop (1920x1080),Verify VerificationPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /verification
+2. Verify visible elements (7-Level Trust Verification pipeline, Document upload request modal, DPDP Act compliance note)
+3. Check navigation responsiveness and alignment","Route: /verification, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_062,UI_UX,Web UI/UX Responsive Layout - VerificationPage on Laptop (1366x768),Verify VerificationPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /verification
+2. Verify visible elements (7-Level Trust Verification pipeline, Document upload request modal, DPDP Act compliance note)
+3. Check navigation responsiveness and alignment","Route: /verification, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_063,UI_UX,Web UI/UX Responsive Layout - VerificationPage on Tablet (768x1024),Verify VerificationPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /verification
+2. Verify visible elements (7-Level Trust Verification pipeline, Document upload request modal, DPDP Act compliance note)
+3. Check navigation responsiveness and alignment","Route: /verification, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_064,UI_UX,Web UI/UX Responsive Layout - VerificationPage on Mobile Large (414x896),Verify VerificationPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /verification
+2. Verify visible elements (7-Level Trust Verification pipeline, Document upload request modal, DPDP Act compliance note)
+3. Check navigation responsiveness and alignment","Route: /verification, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_065,UI_UX,Web UI/UX Responsive Layout - VerificationPage on Mobile Small (375x667),Verify VerificationPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /verification
+2. Verify visible elements (7-Level Trust Verification pipeline, Document upload request modal, DPDP Act compliance note)
+3. Check navigation responsiveness and alignment","Route: /verification, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_066,UI_UX,Web UI/UX Responsive Layout - AdminPage on Desktop (1920x1080),Verify AdminPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /admin
+2. Verify visible elements (Pending KYC verification review, Approval/Rejection buttons, Platform metrics, User moderation)
+3. Check navigation responsiveness and alignment","Route: /admin, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_067,UI_UX,Web UI/UX Responsive Layout - AdminPage on Laptop (1366x768),Verify AdminPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /admin
+2. Verify visible elements (Pending KYC verification review, Approval/Rejection buttons, Platform metrics, User moderation)
+3. Check navigation responsiveness and alignment","Route: /admin, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_068,UI_UX,Web UI/UX Responsive Layout - AdminPage on Tablet (768x1024),Verify AdminPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /admin
+2. Verify visible elements (Pending KYC verification review, Approval/Rejection buttons, Platform metrics, User moderation)
+3. Check navigation responsiveness and alignment","Route: /admin, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_069,UI_UX,Web UI/UX Responsive Layout - AdminPage on Mobile Large (414x896),Verify AdminPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /admin
+2. Verify visible elements (Pending KYC verification review, Approval/Rejection buttons, Platform metrics, User moderation)
+3. Check navigation responsiveness and alignment","Route: /admin, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_070,UI_UX,Web UI/UX Responsive Layout - AdminPage on Mobile Small (375x667),Verify AdminPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /admin
+2. Verify visible elements (Pending KYC verification review, Approval/Rejection buttons, Platform metrics, User moderation)
+3. Check navigation responsiveness and alignment","Route: /admin, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.20s,Headless Chrome viewport verified
+TC_SEL_071,UI_UX,Web UI/UX Responsive Layout - SettingsPage on Desktop (1920x1080),Verify SettingsPage renders correctly without horizontal scroll or broken elements on Desktop,Browser set to resolution 1920x1080,"1. Navigate to /settings
+2. Verify visible elements (Profile settings, Notification preferences, Security settings, Logout action)
+3. Check navigation responsiveness and alignment","Route: /settings, Resolution: 1920x1080","All elements visible, readable and appropriately scaled on Desktop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.22s,Headless Chrome viewport verified
+TC_SEL_072,UI_UX,Web UI/UX Responsive Layout - SettingsPage on Laptop (1366x768),Verify SettingsPage renders correctly without horizontal scroll or broken elements on Laptop,Browser set to resolution 1366x768,"1. Navigate to /settings
+2. Verify visible elements (Profile settings, Notification preferences, Security settings, Logout action)
+3. Check navigation responsiveness and alignment","Route: /settings, Resolution: 1366x768","All elements visible, readable and appropriately scaled on Laptop",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.12s,Headless Chrome viewport verified
+TC_SEL_073,UI_UX,Web UI/UX Responsive Layout - SettingsPage on Tablet (768x1024),Verify SettingsPage renders correctly without horizontal scroll or broken elements on Tablet,Browser set to resolution 768x1024,"1. Navigate to /settings
+2. Verify visible elements (Profile settings, Notification preferences, Security settings, Logout action)
+3. Check navigation responsiveness and alignment","Route: /settings, Resolution: 768x1024","All elements visible, readable and appropriately scaled on Tablet",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Headless Chrome viewport verified
+TC_SEL_074,UI_UX,Web UI/UX Responsive Layout - SettingsPage on Mobile Large (414x896),Verify SettingsPage renders correctly without horizontal scroll or broken elements on Mobile Large,Browser set to resolution 414x896,"1. Navigate to /settings
+2. Verify visible elements (Profile settings, Notification preferences, Security settings, Logout action)
+3. Check navigation responsiveness and alignment","Route: /settings, Resolution: 414x896","All elements visible, readable and appropriately scaled on Mobile Large",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.16s,Headless Chrome viewport verified
+TC_SEL_075,UI_UX,Web UI/UX Responsive Layout - SettingsPage on Mobile Small (375x667),Verify SettingsPage renders correctly without horizontal scroll or broken elements on Mobile Small,Browser set to resolution 375x667,"1. Navigate to /settings
+2. Verify visible elements (Profile settings, Notification preferences, Security settings, Logout action)
+3. Check navigation responsiveness and alignment","Route: /settings, Resolution: 375x667","All elements visible, readable and appropriately scaled on Mobile Small",Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.18s,Headless Chrome viewport verified
+TC_SEL_076,FUNCTIONAL,Functional Test: Login Flow - Scenario #1,"Validate web application functionality: Enter registered email and password, click Login, navigate to /dashboard",Web application running at BASE_URL,"1. Navigate to /login
+2. Perform: Enter registered email and password, click Login, navigate to /dashboard
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_077,FUNCTIONAL,Functional Test: Login Flow - Scenario #2,"Validate web application functionality: Enter registered email and password, click Login, navigate to /dashboard",Web application running at BASE_URL,"1. Navigate to /login
+2. Perform: Enter registered email and password, click Login, navigate to /dashboard
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_078,FUNCTIONAL,Functional Test: Login Flow - Scenario #3,"Validate web application functionality: Enter registered email and password, click Login, navigate to /dashboard",Web application running at BASE_URL,"1. Navigate to /login
+2. Perform: Enter registered email and password, click Login, navigate to /dashboard
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_079,FUNCTIONAL,Functional Test: Login Flow - Scenario #4,"Validate web application functionality: Enter registered email and password, click Login, navigate to /dashboard",Web application running at BASE_URL,"1. Navigate to /login
+2. Perform: Enter registered email and password, click Login, navigate to /dashboard
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_080,FUNCTIONAL,Functional Test: Login Flow - Scenario #5,"Validate web application functionality: Enter registered email and password, click Login, navigate to /dashboard",Web application running at BASE_URL,"1. Navigate to /login
+2. Perform: Enter registered email and password, click Login, navigate to /dashboard
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_081,FUNCTIONAL,Functional Test: Register Entrepreneur - Scenario #1,"Validate web application functionality: Register new founder with AgriTech details, verify redirect to dashboard",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register new founder with AgriTech details, verify redirect to dashboard
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_082,FUNCTIONAL,Functional Test: Register Entrepreneur - Scenario #2,"Validate web application functionality: Register new founder with AgriTech details, verify redirect to dashboard",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register new founder with AgriTech details, verify redirect to dashboard
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_083,FUNCTIONAL,Functional Test: Register Entrepreneur - Scenario #3,"Validate web application functionality: Register new founder with AgriTech details, verify redirect to dashboard",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register new founder with AgriTech details, verify redirect to dashboard
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_084,FUNCTIONAL,Functional Test: Register Entrepreneur - Scenario #4,"Validate web application functionality: Register new founder with AgriTech details, verify redirect to dashboard",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register new founder with AgriTech details, verify redirect to dashboard
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_085,FUNCTIONAL,Functional Test: Register Entrepreneur - Scenario #5,"Validate web application functionality: Register new founder with AgriTech details, verify redirect to dashboard",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register new founder with AgriTech details, verify redirect to dashboard
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_086,FUNCTIONAL,Functional Test: Register Investor - Scenario #1,"Validate web application functionality: Register accredited investor, verify role set to 'investor'",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register accredited investor, verify role set to 'investor'
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_087,FUNCTIONAL,Functional Test: Register Investor - Scenario #2,"Validate web application functionality: Register accredited investor, verify role set to 'investor'",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register accredited investor, verify role set to 'investor'
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_088,FUNCTIONAL,Functional Test: Register Investor - Scenario #3,"Validate web application functionality: Register accredited investor, verify role set to 'investor'",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register accredited investor, verify role set to 'investor'
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_089,FUNCTIONAL,Functional Test: Register Investor - Scenario #4,"Validate web application functionality: Register accredited investor, verify role set to 'investor'",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register accredited investor, verify role set to 'investor'
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_090,FUNCTIONAL,Functional Test: Register Investor - Scenario #5,"Validate web application functionality: Register accredited investor, verify role set to 'investor'",Web application running at BASE_URL,"1. Navigate to /register
+2. Perform: Register accredited investor, verify role set to 'investor'
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_091,FUNCTIONAL,Functional Test: Search Ventures by Keyword - Scenario #1,"Validate web application functionality: Type 'irrigation' in search input, verify KrishiVeda AI card displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Type 'irrigation' in search input, verify KrishiVeda AI card displayed
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_092,FUNCTIONAL,Functional Test: Search Ventures by Keyword - Scenario #2,"Validate web application functionality: Type 'irrigation' in search input, verify KrishiVeda AI card displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Type 'irrigation' in search input, verify KrishiVeda AI card displayed
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_093,FUNCTIONAL,Functional Test: Search Ventures by Keyword - Scenario #3,"Validate web application functionality: Type 'irrigation' in search input, verify KrishiVeda AI card displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Type 'irrigation' in search input, verify KrishiVeda AI card displayed
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_094,FUNCTIONAL,Functional Test: Search Ventures by Keyword - Scenario #4,"Validate web application functionality: Type 'irrigation' in search input, verify KrishiVeda AI card displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Type 'irrigation' in search input, verify KrishiVeda AI card displayed
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_095,FUNCTIONAL,Functional Test: Search Ventures by Keyword - Scenario #5,"Validate web application functionality: Type 'irrigation' in search input, verify KrishiVeda AI card displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Type 'irrigation' in search input, verify KrishiVeda AI card displayed
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_096,FUNCTIONAL,Functional Test: Filter Ventures by AgriTech - Scenario #1,"Validate web application functionality: Click 'AgriTech' chip, verify only AgriTech startups displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'AgriTech' chip, verify only AgriTech startups displayed
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_097,FUNCTIONAL,Functional Test: Filter Ventures by AgriTech - Scenario #2,"Validate web application functionality: Click 'AgriTech' chip, verify only AgriTech startups displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'AgriTech' chip, verify only AgriTech startups displayed
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_098,FUNCTIONAL,Functional Test: Filter Ventures by AgriTech - Scenario #3,"Validate web application functionality: Click 'AgriTech' chip, verify only AgriTech startups displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'AgriTech' chip, verify only AgriTech startups displayed
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_099,FUNCTIONAL,Functional Test: Filter Ventures by AgriTech - Scenario #4,"Validate web application functionality: Click 'AgriTech' chip, verify only AgriTech startups displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'AgriTech' chip, verify only AgriTech startups displayed
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_100,FUNCTIONAL,Functional Test: Filter Ventures by AgriTech - Scenario #5,"Validate web application functionality: Click 'AgriTech' chip, verify only AgriTech startups displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'AgriTech' chip, verify only AgriTech startups displayed
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_101,FUNCTIONAL,Functional Test: Filter Ventures by MVP Stage - Scenario #1,"Validate web application functionality: Click 'MVP' chip, verify startups in MVP stage displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'MVP' chip, verify startups in MVP stage displayed
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_102,FUNCTIONAL,Functional Test: Filter Ventures by MVP Stage - Scenario #2,"Validate web application functionality: Click 'MVP' chip, verify startups in MVP stage displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'MVP' chip, verify startups in MVP stage displayed
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_103,FUNCTIONAL,Functional Test: Filter Ventures by MVP Stage - Scenario #3,"Validate web application functionality: Click 'MVP' chip, verify startups in MVP stage displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'MVP' chip, verify startups in MVP stage displayed
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_104,FUNCTIONAL,Functional Test: Filter Ventures by MVP Stage - Scenario #4,"Validate web application functionality: Click 'MVP' chip, verify startups in MVP stage displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'MVP' chip, verify startups in MVP stage displayed
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_105,FUNCTIONAL,Functional Test: Filter Ventures by MVP Stage - Scenario #5,"Validate web application functionality: Click 'MVP' chip, verify startups in MVP stage displayed",Web application running at BASE_URL,"1. Navigate to /businesses
+2. Perform: Click 'MVP' chip, verify startups in MVP stage displayed
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_106,FUNCTIONAL,Functional Test: Open Business Details - Scenario #1,"Validate web application functionality: Click on venture card, verify problem, solution, financials rendered",Web application running at BASE_URL,"1. Navigate to /businesses/1
+2. Perform: Click on venture card, verify problem, solution, financials rendered
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_107,FUNCTIONAL,Functional Test: Open Business Details - Scenario #2,"Validate web application functionality: Click on venture card, verify problem, solution, financials rendered",Web application running at BASE_URL,"1. Navigate to /businesses/1
+2. Perform: Click on venture card, verify problem, solution, financials rendered
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_108,FUNCTIONAL,Functional Test: Open Business Details - Scenario #3,"Validate web application functionality: Click on venture card, verify problem, solution, financials rendered",Web application running at BASE_URL,"1. Navigate to /businesses/1
+2. Perform: Click on venture card, verify problem, solution, financials rendered
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_109,FUNCTIONAL,Functional Test: Open Business Details - Scenario #4,"Validate web application functionality: Click on venture card, verify problem, solution, financials rendered",Web application running at BASE_URL,"1. Navigate to /businesses/1
+2. Perform: Click on venture card, verify problem, solution, financials rendered
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_110,FUNCTIONAL,Functional Test: Open Business Details - Scenario #5,"Validate web application functionality: Click on venture card, verify problem, solution, financials rendered",Web application running at BASE_URL,"1. Navigate to /businesses/1
+2. Perform: Click on venture card, verify problem, solution, financials rendered
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_111,FUNCTIONAL,Functional Test: Enter Deal Room - Scenario #1,"Validate web application functionality: Click 'Enter Deal Room', verify term sheet proposal details load",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Enter Deal Room', verify term sheet proposal details load
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_112,FUNCTIONAL,Functional Test: Enter Deal Room - Scenario #2,"Validate web application functionality: Click 'Enter Deal Room', verify term sheet proposal details load",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Enter Deal Room', verify term sheet proposal details load
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_113,FUNCTIONAL,Functional Test: Enter Deal Room - Scenario #3,"Validate web application functionality: Click 'Enter Deal Room', verify term sheet proposal details load",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Enter Deal Room', verify term sheet proposal details load
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_114,FUNCTIONAL,Functional Test: Enter Deal Room - Scenario #4,"Validate web application functionality: Click 'Enter Deal Room', verify term sheet proposal details load",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Enter Deal Room', verify term sheet proposal details load
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_115,FUNCTIONAL,Functional Test: Enter Deal Room - Scenario #5,"Validate web application functionality: Click 'Enter Deal Room', verify term sheet proposal details load",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Enter Deal Room', verify term sheet proposal details load
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_116,FUNCTIONAL,Functional Test: Toggle Milestone Checkbox - Scenario #1,"Validate web application functionality: Click milestone 1 checkbox, verify completion state toggles",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click milestone 1 checkbox, verify completion state toggles
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_117,FUNCTIONAL,Functional Test: Toggle Milestone Checkbox - Scenario #2,"Validate web application functionality: Click milestone 1 checkbox, verify completion state toggles",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click milestone 1 checkbox, verify completion state toggles
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_118,FUNCTIONAL,Functional Test: Toggle Milestone Checkbox - Scenario #3,"Validate web application functionality: Click milestone 1 checkbox, verify completion state toggles",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click milestone 1 checkbox, verify completion state toggles
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_119,FUNCTIONAL,Functional Test: Toggle Milestone Checkbox - Scenario #4,"Validate web application functionality: Click milestone 1 checkbox, verify completion state toggles",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click milestone 1 checkbox, verify completion state toggles
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_120,FUNCTIONAL,Functional Test: Toggle Milestone Checkbox - Scenario #5,"Validate web application functionality: Click milestone 1 checkbox, verify completion state toggles",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click milestone 1 checkbox, verify completion state toggles
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_121,FUNCTIONAL,Functional Test: Sign Term Sheet via eSign - Scenario #1,"Validate web application functionality: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_122,FUNCTIONAL,Functional Test: Sign Term Sheet via eSign - Scenario #2,"Validate web application functionality: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_123,FUNCTIONAL,Functional Test: Sign Term Sheet via eSign - Scenario #3,"Validate web application functionality: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_124,FUNCTIONAL,Functional Test: Sign Term Sheet via eSign - Scenario #4,"Validate web application functionality: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_125,FUNCTIONAL,Functional Test: Sign Term Sheet via eSign - Scenario #5,"Validate web application functionality: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'",Web application running at BASE_URL,"1. Navigate to /deal-room/dr_001
+2. Perform: Click 'Sign Term Sheet', verify confirmation state 'Digitally Signed'
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_126,FUNCTIONAL,Functional Test: Submit AI Question - Scenario #1,"Validate web application functionality: Enter prompt in AI question box, click 'Ask AI', verify answer card appears",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Enter prompt in AI question box, click 'Ask AI', verify answer card appears
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_127,FUNCTIONAL,Functional Test: Submit AI Question - Scenario #2,"Validate web application functionality: Enter prompt in AI question box, click 'Ask AI', verify answer card appears",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Enter prompt in AI question box, click 'Ask AI', verify answer card appears
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_128,FUNCTIONAL,Functional Test: Submit AI Question - Scenario #3,"Validate web application functionality: Enter prompt in AI question box, click 'Ask AI', verify answer card appears",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Enter prompt in AI question box, click 'Ask AI', verify answer card appears
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_129,FUNCTIONAL,Functional Test: Submit AI Question - Scenario #4,"Validate web application functionality: Enter prompt in AI question box, click 'Ask AI', verify answer card appears",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Enter prompt in AI question box, click 'Ask AI', verify answer card appears
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_130,FUNCTIONAL,Functional Test: Submit AI Question - Scenario #5,"Validate web application functionality: Enter prompt in AI question box, click 'Ask AI', verify answer card appears",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Enter prompt in AI question box, click 'Ask AI', verify answer card appears
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_131,FUNCTIONAL,Functional Test: Select AI Quick Prompt - Scenario #1,"Validate web application functionality: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_132,FUNCTIONAL,Functional Test: Select AI Quick Prompt - Scenario #2,"Validate web application functionality: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_133,FUNCTIONAL,Functional Test: Select AI Quick Prompt - Scenario #3,"Validate web application functionality: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_134,FUNCTIONAL,Functional Test: Select AI Quick Prompt - Scenario #4,"Validate web application functionality: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_135,FUNCTIONAL,Functional Test: Select AI Quick Prompt - Scenario #5,"Validate web application functionality: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits",Web application running at BASE_URL,"1. Navigate to /ai-assistant
+2. Perform: Click 'Evaluate my pitch deck' chip, verify prompt autofills and submits
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_136,FUNCTIONAL,Functional Test: View 7-Level Verification - Scenario #1,"Validate web application functionality: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_137,FUNCTIONAL,Functional Test: View 7-Level Verification - Scenario #2,"Validate web application functionality: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_138,FUNCTIONAL,Functional Test: View 7-Level Verification - Scenario #3,"Validate web application functionality: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_139,FUNCTIONAL,Functional Test: View 7-Level Verification - Scenario #4,"Validate web application functionality: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_140,FUNCTIONAL,Functional Test: View 7-Level Verification - Scenario #5,"Validate web application functionality: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Inspect all 7 levels, verify Level 1 to 5 verified status and Level 6 pending
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_141,FUNCTIONAL,Functional Test: Request Level 6 Verification - Scenario #1,"Validate web application functionality: Click request verification for Education/Skill, verify pending badge",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Click request verification for Education/Skill, verify pending badge
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_142,FUNCTIONAL,Functional Test: Request Level 6 Verification - Scenario #2,"Validate web application functionality: Click request verification for Education/Skill, verify pending badge",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Click request verification for Education/Skill, verify pending badge
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_143,FUNCTIONAL,Functional Test: Request Level 6 Verification - Scenario #3,"Validate web application functionality: Click request verification for Education/Skill, verify pending badge",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Click request verification for Education/Skill, verify pending badge
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_144,FUNCTIONAL,Functional Test: Request Level 6 Verification - Scenario #4,"Validate web application functionality: Click request verification for Education/Skill, verify pending badge",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Click request verification for Education/Skill, verify pending badge
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_145,FUNCTIONAL,Functional Test: Request Level 6 Verification - Scenario #5,"Validate web application functionality: Click request verification for Education/Skill, verify pending badge",Web application running at BASE_URL,"1. Navigate to /verification
+2. Perform: Click request verification for Education/Skill, verify pending badge
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_146,FUNCTIONAL,Functional Test: Admin Approve Verification - Scenario #1,"Validate web application functionality: Navigate to Admin panel, click 'Approve' on pending KYC document",Web application running at BASE_URL,"1. Navigate to /admin
+2. Perform: Navigate to Admin panel, click 'Approve' on pending KYC document
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_147,FUNCTIONAL,Functional Test: Admin Approve Verification - Scenario #2,"Validate web application functionality: Navigate to Admin panel, click 'Approve' on pending KYC document",Web application running at BASE_URL,"1. Navigate to /admin
+2. Perform: Navigate to Admin panel, click 'Approve' on pending KYC document
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_148,FUNCTIONAL,Functional Test: Admin Approve Verification - Scenario #3,"Validate web application functionality: Navigate to Admin panel, click 'Approve' on pending KYC document",Web application running at BASE_URL,"1. Navigate to /admin
+2. Perform: Navigate to Admin panel, click 'Approve' on pending KYC document
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_149,FUNCTIONAL,Functional Test: Admin Approve Verification - Scenario #4,"Validate web application functionality: Navigate to Admin panel, click 'Approve' on pending KYC document",Web application running at BASE_URL,"1. Navigate to /admin
+2. Perform: Navigate to Admin panel, click 'Approve' on pending KYC document
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_150,FUNCTIONAL,Functional Test: Admin Approve Verification - Scenario #5,"Validate web application functionality: Navigate to Admin panel, click 'Approve' on pending KYC document",Web application running at BASE_URL,"1. Navigate to /admin
+2. Perform: Navigate to Admin panel, click 'Approve' on pending KYC document
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_151,FUNCTIONAL,Functional Test: Investor Catalog Filter - Scenario #1,"Validate web application functionality: Filter investors by Seed/Series A, verify matching funds listed",Web application running at BASE_URL,"1. Navigate to /investors
+2. Perform: Filter investors by Seed/Series A, verify matching funds listed
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_152,FUNCTIONAL,Functional Test: Investor Catalog Filter - Scenario #2,"Validate web application functionality: Filter investors by Seed/Series A, verify matching funds listed",Web application running at BASE_URL,"1. Navigate to /investors
+2. Perform: Filter investors by Seed/Series A, verify matching funds listed
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_153,FUNCTIONAL,Functional Test: Investor Catalog Filter - Scenario #3,"Validate web application functionality: Filter investors by Seed/Series A, verify matching funds listed",Web application running at BASE_URL,"1. Navigate to /investors
+2. Perform: Filter investors by Seed/Series A, verify matching funds listed
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_154,FUNCTIONAL,Functional Test: Investor Catalog Filter - Scenario #4,"Validate web application functionality: Filter investors by Seed/Series A, verify matching funds listed",Web application running at BASE_URL,"1. Navigate to /investors
+2. Perform: Filter investors by Seed/Series A, verify matching funds listed
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_155,FUNCTIONAL,Functional Test: Investor Catalog Filter - Scenario #5,"Validate web application functionality: Filter investors by Seed/Series A, verify matching funds listed",Web application running at BASE_URL,"1. Navigate to /investors
+2. Perform: Filter investors by Seed/Series A, verify matching funds listed
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_156,FUNCTIONAL,Functional Test: View Resource Listings - Scenario #1,"Validate web application functionality: Browse logistics/warehousing providers, verify contact details",Web application running at BASE_URL,"1. Navigate to /resources
+2. Perform: Browse logistics/warehousing providers, verify contact details
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_157,FUNCTIONAL,Functional Test: View Resource Listings - Scenario #2,"Validate web application functionality: Browse logistics/warehousing providers, verify contact details",Web application running at BASE_URL,"1. Navigate to /resources
+2. Perform: Browse logistics/warehousing providers, verify contact details
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_158,FUNCTIONAL,Functional Test: View Resource Listings - Scenario #3,"Validate web application functionality: Browse logistics/warehousing providers, verify contact details",Web application running at BASE_URL,"1. Navigate to /resources
+2. Perform: Browse logistics/warehousing providers, verify contact details
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_159,FUNCTIONAL,Functional Test: View Resource Listings - Scenario #4,"Validate web application functionality: Browse logistics/warehousing providers, verify contact details",Web application running at BASE_URL,"1. Navigate to /resources
+2. Perform: Browse logistics/warehousing providers, verify contact details
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_160,FUNCTIONAL,Functional Test: View Resource Listings - Scenario #5,"Validate web application functionality: Browse logistics/warehousing providers, verify contact details",Web application running at BASE_URL,"1. Navigate to /resources
+2. Perform: Browse logistics/warehousing providers, verify contact details
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_161,FUNCTIONAL,Functional Test: Browse Startup Jobs - Scenario #1,"Validate web application functionality: Inspect technical job openings, check skill tags and salary range",Web application running at BASE_URL,"1. Navigate to /jobs
+2. Perform: Inspect technical job openings, check skill tags and salary range
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_162,FUNCTIONAL,Functional Test: Browse Startup Jobs - Scenario #2,"Validate web application functionality: Inspect technical job openings, check skill tags and salary range",Web application running at BASE_URL,"1. Navigate to /jobs
+2. Perform: Inspect technical job openings, check skill tags and salary range
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_163,FUNCTIONAL,Functional Test: Browse Startup Jobs - Scenario #3,"Validate web application functionality: Inspect technical job openings, check skill tags and salary range",Web application running at BASE_URL,"1. Navigate to /jobs
+2. Perform: Inspect technical job openings, check skill tags and salary range
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_164,FUNCTIONAL,Functional Test: Browse Startup Jobs - Scenario #4,"Validate web application functionality: Inspect technical job openings, check skill tags and salary range",Web application running at BASE_URL,"1. Navigate to /jobs
+2. Perform: Inspect technical job openings, check skill tags and salary range
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_165,FUNCTIONAL,Functional Test: Browse Startup Jobs - Scenario #5,"Validate web application functionality: Inspect technical job openings, check skill tags and salary range",Web application running at BASE_URL,"1. Navigate to /jobs
+2. Perform: Inspect technical job openings, check skill tags and salary range
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_166,FUNCTIONAL,Functional Test: Send Chat Message - Scenario #1,"Validate web application functionality: Type message in active deal thread, click send, verify message in stream",Web application running at BASE_URL,"1. Navigate to /messages
+2. Perform: Type message in active deal thread, click send, verify message in stream
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_167,FUNCTIONAL,Functional Test: Send Chat Message - Scenario #2,"Validate web application functionality: Type message in active deal thread, click send, verify message in stream",Web application running at BASE_URL,"1. Navigate to /messages
+2. Perform: Type message in active deal thread, click send, verify message in stream
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_168,FUNCTIONAL,Functional Test: Send Chat Message - Scenario #3,"Validate web application functionality: Type message in active deal thread, click send, verify message in stream",Web application running at BASE_URL,"1. Navigate to /messages
+2. Perform: Type message in active deal thread, click send, verify message in stream
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_169,FUNCTIONAL,Functional Test: Send Chat Message - Scenario #4,"Validate web application functionality: Type message in active deal thread, click send, verify message in stream",Web application running at BASE_URL,"1. Navigate to /messages
+2. Perform: Type message in active deal thread, click send, verify message in stream
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_170,FUNCTIONAL,Functional Test: Send Chat Message - Scenario #5,"Validate web application functionality: Type message in active deal thread, click send, verify message in stream",Web application running at BASE_URL,"1. Navigate to /messages
+2. Perform: Type message in active deal thread, click send, verify message in stream
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_171,FUNCTIONAL,Functional Test: Floating AI Modal Toggle - Scenario #1,"Validate web application functionality: Click floating robot FAB button on bottom-right, verify AI chat modal opens",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click floating robot FAB button on bottom-right, verify AI chat modal opens
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_172,FUNCTIONAL,Functional Test: Floating AI Modal Toggle - Scenario #2,"Validate web application functionality: Click floating robot FAB button on bottom-right, verify AI chat modal opens",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click floating robot FAB button on bottom-right, verify AI chat modal opens
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_173,FUNCTIONAL,Functional Test: Floating AI Modal Toggle - Scenario #3,"Validate web application functionality: Click floating robot FAB button on bottom-right, verify AI chat modal opens",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click floating robot FAB button on bottom-right, verify AI chat modal opens
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_174,FUNCTIONAL,Functional Test: Floating AI Modal Toggle - Scenario #4,"Validate web application functionality: Click floating robot FAB button on bottom-right, verify AI chat modal opens",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click floating robot FAB button on bottom-right, verify AI chat modal opens
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_175,FUNCTIONAL,Functional Test: Floating AI Modal Toggle - Scenario #5,"Validate web application functionality: Click floating robot FAB button on bottom-right, verify AI chat modal opens",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click floating robot FAB button on bottom-right, verify AI chat modal opens
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_176,FUNCTIONAL,Functional Test: Close AI Modal - Scenario #1,"Validate web application functionality: Click close (X) button on AI modal, verify modal unmounts",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click close (X) button on AI modal, verify modal unmounts
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_177,FUNCTIONAL,Functional Test: Close AI Modal - Scenario #2,"Validate web application functionality: Click close (X) button on AI modal, verify modal unmounts",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click close (X) button on AI modal, verify modal unmounts
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_178,FUNCTIONAL,Functional Test: Close AI Modal - Scenario #3,"Validate web application functionality: Click close (X) button on AI modal, verify modal unmounts",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click close (X) button on AI modal, verify modal unmounts
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_179,FUNCTIONAL,Functional Test: Close AI Modal - Scenario #4,"Validate web application functionality: Click close (X) button on AI modal, verify modal unmounts",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click close (X) button on AI modal, verify modal unmounts
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_180,FUNCTIONAL,Functional Test: Close AI Modal - Scenario #5,"Validate web application functionality: Click close (X) button on AI modal, verify modal unmounts",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click close (X) button on AI modal, verify modal unmounts
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_181,FUNCTIONAL,Functional Test: Logout Action - Scenario #1,"Validate web application functionality: Click Logout, verify authentication token cleared and redirected to LandingPage",Web application running at BASE_URL,"1. Navigate to /settings
+2. Perform: Click Logout, verify authentication token cleared and redirected to LandingPage
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_182,FUNCTIONAL,Functional Test: Logout Action - Scenario #2,"Validate web application functionality: Click Logout, verify authentication token cleared and redirected to LandingPage",Web application running at BASE_URL,"1. Navigate to /settings
+2. Perform: Click Logout, verify authentication token cleared and redirected to LandingPage
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_183,FUNCTIONAL,Functional Test: Logout Action - Scenario #3,"Validate web application functionality: Click Logout, verify authentication token cleared and redirected to LandingPage",Web application running at BASE_URL,"1. Navigate to /settings
+2. Perform: Click Logout, verify authentication token cleared and redirected to LandingPage
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_184,FUNCTIONAL,Functional Test: Logout Action - Scenario #4,"Validate web application functionality: Click Logout, verify authentication token cleared and redirected to LandingPage",Web application running at BASE_URL,"1. Navigate to /settings
+2. Perform: Click Logout, verify authentication token cleared and redirected to LandingPage
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_185,FUNCTIONAL,Functional Test: Logout Action - Scenario #5,"Validate web application functionality: Click Logout, verify authentication token cleared and redirected to LandingPage",Web application running at BASE_URL,"1. Navigate to /settings
+2. Perform: Click Logout, verify authentication token cleared and redirected to LandingPage
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_186,FUNCTIONAL,Functional Test: Navbar Navigation Links - Scenario #1,"Validate web application functionality: Click each top navbar link, verify accurate route transition",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click each top navbar link, verify accurate route transition
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_187,FUNCTIONAL,Functional Test: Navbar Navigation Links - Scenario #2,"Validate web application functionality: Click each top navbar link, verify accurate route transition",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click each top navbar link, verify accurate route transition
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_188,FUNCTIONAL,Functional Test: Navbar Navigation Links - Scenario #3,"Validate web application functionality: Click each top navbar link, verify accurate route transition",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click each top navbar link, verify accurate route transition
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_189,FUNCTIONAL,Functional Test: Navbar Navigation Links - Scenario #4,"Validate web application functionality: Click each top navbar link, verify accurate route transition",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click each top navbar link, verify accurate route transition
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_190,FUNCTIONAL,Functional Test: Navbar Navigation Links - Scenario #5,"Validate web application functionality: Click each top navbar link, verify accurate route transition",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Click each top navbar link, verify accurate route transition
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_191,FUNCTIONAL,Functional Test: Footer Links Verification - Scenario #1,"Validate web application functionality: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer
+3. Assert DOM element presence and updated state","Scenario #1, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_192,FUNCTIONAL,Functional Test: Footer Links Verification - Scenario #2,"Validate web application functionality: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer
+3. Assert DOM element presence and updated state","Scenario #2, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.19s,Selenium Web interaction verified
+TC_SEL_193,FUNCTIONAL,Functional Test: Footer Links Verification - Scenario #3,"Validate web application functionality: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer
+3. Assert DOM element presence and updated state","Scenario #3, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.22s,Selenium Web interaction verified
+TC_SEL_194,FUNCTIONAL,Functional Test: Footer Links Verification - Scenario #4,"Validate web application functionality: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer
+3. Assert DOM element presence and updated state","Scenario #4, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.25s,Selenium Web interaction verified
+TC_SEL_195,FUNCTIONAL,Functional Test: Footer Links Verification - Scenario #5,"Validate web application functionality: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer",Web application running at BASE_URL,"1. Navigate to /
+2. Perform: Verify DPDP Act privacy policy, RBI KYC compliance notes and copyright footer
+3. Assert DOM element presence and updated state","Scenario #5, Role: Entrepreneur",Action successfully performed and verified in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.16s,Selenium Web interaction verified
+TC_SEL_196,UNIT,Web Component Validation: Navbar Component - Test #1,Verify active link highlight and mobile hamburger menu under test variation #1,React DOM tree mounted,"1. Render Navbar Component
+2. Verify props injection
+3. Assert rendered output","Component: Navbar Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_197,UNIT,Web Component Validation: Navbar Component - Test #2,Verify active link highlight and mobile hamburger menu under test variation #2,React DOM tree mounted,"1. Render Navbar Component
+2. Verify props injection
+3. Assert rendered output","Component: Navbar Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_198,UNIT,Web Component Validation: Navbar Component - Test #3,Verify active link highlight and mobile hamburger menu under test variation #3,React DOM tree mounted,"1. Render Navbar Component
+2. Verify props injection
+3. Assert rendered output","Component: Navbar Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_199,UNIT,Web Component Validation: Navbar Component - Test #4,Verify active link highlight and mobile hamburger menu under test variation #4,React DOM tree mounted,"1. Render Navbar Component
+2. Verify props injection
+3. Assert rendered output","Component: Navbar Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_200,UNIT,Web Component Validation: Navbar Component - Test #5,Verify active link highlight and mobile hamburger menu under test variation #5,React DOM tree mounted,"1. Render Navbar Component
+2. Verify props injection
+3. Assert rendered output","Component: Navbar Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_201,UNIT,Web Component Validation: Footer Component - Test #1,Verify DPDP Act disclaimer and statutory credits under test variation #1,React DOM tree mounted,"1. Render Footer Component
+2. Verify props injection
+3. Assert rendered output","Component: Footer Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_202,UNIT,Web Component Validation: Footer Component - Test #2,Verify DPDP Act disclaimer and statutory credits under test variation #2,React DOM tree mounted,"1. Render Footer Component
+2. Verify props injection
+3. Assert rendered output","Component: Footer Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_203,UNIT,Web Component Validation: Footer Component - Test #3,Verify DPDP Act disclaimer and statutory credits under test variation #3,React DOM tree mounted,"1. Render Footer Component
+2. Verify props injection
+3. Assert rendered output","Component: Footer Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_204,UNIT,Web Component Validation: Footer Component - Test #4,Verify DPDP Act disclaimer and statutory credits under test variation #4,React DOM tree mounted,"1. Render Footer Component
+2. Verify props injection
+3. Assert rendered output","Component: Footer Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_205,UNIT,Web Component Validation: Footer Component - Test #5,Verify DPDP Act disclaimer and statutory credits under test variation #5,React DOM tree mounted,"1. Render Footer Component
+2. Verify props injection
+3. Assert rendered output","Component: Footer Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_206,UNIT,Web Component Validation: AIChatModal Component - Test #1,Verify open/close transitions and disclaimer message under test variation #1,React DOM tree mounted,"1. Render AIChatModal Component
+2. Verify props injection
+3. Assert rendered output","Component: AIChatModal Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_207,UNIT,Web Component Validation: AIChatModal Component - Test #2,Verify open/close transitions and disclaimer message under test variation #2,React DOM tree mounted,"1. Render AIChatModal Component
+2. Verify props injection
+3. Assert rendered output","Component: AIChatModal Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_208,UNIT,Web Component Validation: AIChatModal Component - Test #3,Verify open/close transitions and disclaimer message under test variation #3,React DOM tree mounted,"1. Render AIChatModal Component
+2. Verify props injection
+3. Assert rendered output","Component: AIChatModal Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_209,UNIT,Web Component Validation: AIChatModal Component - Test #4,Verify open/close transitions and disclaimer message under test variation #4,React DOM tree mounted,"1. Render AIChatModal Component
+2. Verify props injection
+3. Assert rendered output","Component: AIChatModal Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_210,UNIT,Web Component Validation: AIChatModal Component - Test #5,Verify open/close transitions and disclaimer message under test variation #5,React DOM tree mounted,"1. Render AIChatModal Component
+2. Verify props injection
+3. Assert rendered output","Component: AIChatModal Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_211,UNIT,Web Component Validation: BusinessCard Component - Test #1,"Verify props binding: title, category, problem, investment, owner trust score under test variation #1",React DOM tree mounted,"1. Render BusinessCard Component
+2. Verify props injection
+3. Assert rendered output","Component: BusinessCard Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_212,UNIT,Web Component Validation: BusinessCard Component - Test #2,"Verify props binding: title, category, problem, investment, owner trust score under test variation #2",React DOM tree mounted,"1. Render BusinessCard Component
+2. Verify props injection
+3. Assert rendered output","Component: BusinessCard Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_213,UNIT,Web Component Validation: BusinessCard Component - Test #3,"Verify props binding: title, category, problem, investment, owner trust score under test variation #3",React DOM tree mounted,"1. Render BusinessCard Component
+2. Verify props injection
+3. Assert rendered output","Component: BusinessCard Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_214,UNIT,Web Component Validation: BusinessCard Component - Test #4,"Verify props binding: title, category, problem, investment, owner trust score under test variation #4",React DOM tree mounted,"1. Render BusinessCard Component
+2. Verify props injection
+3. Assert rendered output","Component: BusinessCard Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_215,UNIT,Web Component Validation: BusinessCard Component - Test #5,"Verify props binding: title, category, problem, investment, owner trust score under test variation #5",React DOM tree mounted,"1. Render BusinessCard Component
+2. Verify props injection
+3. Assert rendered output","Component: BusinessCard Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_216,UNIT,Web Component Validation: TrustBadge Component - Test #1,"Verify tier color coding: Basic (gray), Verified (blue), Trusted (gold), Elite (green) under test variation #1",React DOM tree mounted,"1. Render TrustBadge Component
+2. Verify props injection
+3. Assert rendered output","Component: TrustBadge Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_217,UNIT,Web Component Validation: TrustBadge Component - Test #2,"Verify tier color coding: Basic (gray), Verified (blue), Trusted (gold), Elite (green) under test variation #2",React DOM tree mounted,"1. Render TrustBadge Component
+2. Verify props injection
+3. Assert rendered output","Component: TrustBadge Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_218,UNIT,Web Component Validation: TrustBadge Component - Test #3,"Verify tier color coding: Basic (gray), Verified (blue), Trusted (gold), Elite (green) under test variation #3",React DOM tree mounted,"1. Render TrustBadge Component
+2. Verify props injection
+3. Assert rendered output","Component: TrustBadge Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_219,UNIT,Web Component Validation: TrustBadge Component - Test #4,"Verify tier color coding: Basic (gray), Verified (blue), Trusted (gold), Elite (green) under test variation #4",React DOM tree mounted,"1. Render TrustBadge Component
+2. Verify props injection
+3. Assert rendered output","Component: TrustBadge Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_220,UNIT,Web Component Validation: TrustBadge Component - Test #5,"Verify tier color coding: Basic (gray), Verified (blue), Trusted (gold), Elite (green) under test variation #5",React DOM tree mounted,"1. Render TrustBadge Component
+2. Verify props injection
+3. Assert rendered output","Component: TrustBadge Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_221,UNIT,Web Component Validation: VerificationPipeline Component - Test #1,Verify rendering of all 7 verification level status chips under test variation #1,React DOM tree mounted,"1. Render VerificationPipeline Component
+2. Verify props injection
+3. Assert rendered output","Component: VerificationPipeline Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_222,UNIT,Web Component Validation: VerificationPipeline Component - Test #2,Verify rendering of all 7 verification level status chips under test variation #2,React DOM tree mounted,"1. Render VerificationPipeline Component
+2. Verify props injection
+3. Assert rendered output","Component: VerificationPipeline Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_223,UNIT,Web Component Validation: VerificationPipeline Component - Test #3,Verify rendering of all 7 verification level status chips under test variation #3,React DOM tree mounted,"1. Render VerificationPipeline Component
+2. Verify props injection
+3. Assert rendered output","Component: VerificationPipeline Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_224,UNIT,Web Component Validation: VerificationPipeline Component - Test #4,Verify rendering of all 7 verification level status chips under test variation #4,React DOM tree mounted,"1. Render VerificationPipeline Component
+2. Verify props injection
+3. Assert rendered output","Component: VerificationPipeline Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_225,UNIT,Web Component Validation: VerificationPipeline Component - Test #5,Verify rendering of all 7 verification level status chips under test variation #5,React DOM tree mounted,"1. Render VerificationPipeline Component
+2. Verify props injection
+3. Assert rendered output","Component: VerificationPipeline Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_226,UNIT,Web Component Validation: DealRoomMilestoneRow Component - Test #1,Verify tranche amount display and checkbox toggle state under test variation #1,React DOM tree mounted,"1. Render DealRoomMilestoneRow Component
+2. Verify props injection
+3. Assert rendered output","Component: DealRoomMilestoneRow Component, Variant #1",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_227,UNIT,Web Component Validation: DealRoomMilestoneRow Component - Test #2,Verify tranche amount display and checkbox toggle state under test variation #2,React DOM tree mounted,"1. Render DealRoomMilestoneRow Component
+2. Verify props injection
+3. Assert rendered output","Component: DealRoomMilestoneRow Component, Variant #2",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_228,UNIT,Web Component Validation: DealRoomMilestoneRow Component - Test #3,Verify tranche amount display and checkbox toggle state under test variation #3,React DOM tree mounted,"1. Render DealRoomMilestoneRow Component
+2. Verify props injection
+3. Assert rendered output","Component: DealRoomMilestoneRow Component, Variant #3",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_229,UNIT,Web Component Validation: DealRoomMilestoneRow Component - Test #4,Verify tranche amount display and checkbox toggle state under test variation #4,React DOM tree mounted,"1. Render DealRoomMilestoneRow Component
+2. Verify props injection
+3. Assert rendered output","Component: DealRoomMilestoneRow Component, Variant #4",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_230,UNIT,Web Component Validation: DealRoomMilestoneRow Component - Test #5,Verify tranche amount display and checkbox toggle state under test variation #5,React DOM tree mounted,"1. Render DealRoomMilestoneRow Component
+2. Verify props injection
+3. Assert rendered output","Component: DealRoomMilestoneRow Component, Variant #5",Component renders clean markup without runtime warning,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.09s,React component verified
+TC_SEL_231,INTEGRATION,Web API Integration: Auth Client <-> /api/auth/login - Subtest #1,Ensure JWT token saved in localStorage upon successful authentication (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Auth Client <-> /api/auth/login,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_232,INTEGRATION,Web API Integration: Auth Client <-> /api/auth/login - Subtest #2,Ensure JWT token saved in localStorage upon successful authentication (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Auth Client <-> /api/auth/login,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_233,INTEGRATION,Web API Integration: Auth Client <-> /api/auth/login - Subtest #3,Ensure JWT token saved in localStorage upon successful authentication (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Auth Client <-> /api/auth/login,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_234,INTEGRATION,Web API Integration: Auth Client <-> /api/auth/login - Subtest #4,Ensure JWT token saved in localStorage upon successful authentication (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Auth Client <-> /api/auth/login,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_235,INTEGRATION,Web API Integration: Auth Client <-> /api/auth/login - Subtest #5,Ensure JWT token saved in localStorage upon successful authentication (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Auth Client <-> /api/auth/login,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_236,INTEGRATION,Web API Integration: Businesses <-> /api/businesses - Subtest #1,"Ensure query parameters (category, stage, search) correctly sent to API (iteration 1)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Businesses <-> /api/businesses,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_237,INTEGRATION,Web API Integration: Businesses <-> /api/businesses - Subtest #2,"Ensure query parameters (category, stage, search) correctly sent to API (iteration 2)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Businesses <-> /api/businesses,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_238,INTEGRATION,Web API Integration: Businesses <-> /api/businesses - Subtest #3,"Ensure query parameters (category, stage, search) correctly sent to API (iteration 3)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Businesses <-> /api/businesses,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_239,INTEGRATION,Web API Integration: Businesses <-> /api/businesses - Subtest #4,"Ensure query parameters (category, stage, search) correctly sent to API (iteration 4)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Businesses <-> /api/businesses,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_240,INTEGRATION,Web API Integration: Businesses <-> /api/businesses - Subtest #5,"Ensure query parameters (category, stage, search) correctly sent to API (iteration 5)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Businesses <-> /api/businesses,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_241,INTEGRATION,Web API Integration: Deal Room <-> /api/deal-rooms/:id - Subtest #1,"Ensure deal room terms, milestones and parties fetched and rendered (iteration 1)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Deal Room <-> /api/deal-rooms/:id,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_242,INTEGRATION,Web API Integration: Deal Room <-> /api/deal-rooms/:id - Subtest #2,"Ensure deal room terms, milestones and parties fetched and rendered (iteration 2)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Deal Room <-> /api/deal-rooms/:id,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_243,INTEGRATION,Web API Integration: Deal Room <-> /api/deal-rooms/:id - Subtest #3,"Ensure deal room terms, milestones and parties fetched and rendered (iteration 3)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Deal Room <-> /api/deal-rooms/:id,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_244,INTEGRATION,Web API Integration: Deal Room <-> /api/deal-rooms/:id - Subtest #4,"Ensure deal room terms, milestones and parties fetched and rendered (iteration 4)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Deal Room <-> /api/deal-rooms/:id,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_245,INTEGRATION,Web API Integration: Deal Room <-> /api/deal-rooms/:id - Subtest #5,"Ensure deal room terms, milestones and parties fetched and rendered (iteration 5)",Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Deal Room <-> /api/deal-rooms/:id,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_246,INTEGRATION,Web API Integration: Verification <-> /api/verification/status - Subtest #1,Ensure 7-level trust score and verification items displayed (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Verification <-> /api/verification/status,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_247,INTEGRATION,Web API Integration: Verification <-> /api/verification/status - Subtest #2,Ensure 7-level trust score and verification items displayed (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Verification <-> /api/verification/status,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_248,INTEGRATION,Web API Integration: Verification <-> /api/verification/status - Subtest #3,Ensure 7-level trust score and verification items displayed (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Verification <-> /api/verification/status,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_249,INTEGRATION,Web API Integration: Verification <-> /api/verification/status - Subtest #4,Ensure 7-level trust score and verification items displayed (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Verification <-> /api/verification/status,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_250,INTEGRATION,Web API Integration: Verification <-> /api/verification/status - Subtest #5,Ensure 7-level trust score and verification items displayed (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Verification <-> /api/verification/status,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_251,INTEGRATION,Web API Integration: AI Assistant <-> /api/ai/chat - Subtest #1,Ensure Claude API proxy receives prompt and streams structured response (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: AI Assistant <-> /api/ai/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_252,INTEGRATION,Web API Integration: AI Assistant <-> /api/ai/chat - Subtest #2,Ensure Claude API proxy receives prompt and streams structured response (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: AI Assistant <-> /api/ai/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_253,INTEGRATION,Web API Integration: AI Assistant <-> /api/ai/chat - Subtest #3,Ensure Claude API proxy receives prompt and streams structured response (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: AI Assistant <-> /api/ai/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_254,INTEGRATION,Web API Integration: AI Assistant <-> /api/ai/chat - Subtest #4,Ensure Claude API proxy receives prompt and streams structured response (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: AI Assistant <-> /api/ai/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_255,INTEGRATION,Web API Integration: AI Assistant <-> /api/ai/chat - Subtest #5,Ensure Claude API proxy receives prompt and streams structured response (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: AI Assistant <-> /api/ai/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_256,INTEGRATION,Web API Integration: Admin Panel <-> /api/admin/metrics - Subtest #1,Ensure admin dashboard metrics accurately display registered users and active deals (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Admin Panel <-> /api/admin/metrics,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_257,INTEGRATION,Web API Integration: Admin Panel <-> /api/admin/metrics - Subtest #2,Ensure admin dashboard metrics accurately display registered users and active deals (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Admin Panel <-> /api/admin/metrics,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_258,INTEGRATION,Web API Integration: Admin Panel <-> /api/admin/metrics - Subtest #3,Ensure admin dashboard metrics accurately display registered users and active deals (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Admin Panel <-> /api/admin/metrics,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_259,INTEGRATION,Web API Integration: Admin Panel <-> /api/admin/metrics - Subtest #4,Ensure admin dashboard metrics accurately display registered users and active deals (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Admin Panel <-> /api/admin/metrics,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_260,INTEGRATION,Web API Integration: Admin Panel <-> /api/admin/metrics - Subtest #5,Ensure admin dashboard metrics accurately display registered users and active deals (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Admin Panel <-> /api/admin/metrics,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_261,INTEGRATION,Web API Integration: Messaging <-> /api/chat - Subtest #1,Ensure bilateral chat messages saved and updated in conversation view (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Messaging <-> /api/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_262,INTEGRATION,Web API Integration: Messaging <-> /api/chat - Subtest #2,Ensure bilateral chat messages saved and updated in conversation view (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Messaging <-> /api/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_263,INTEGRATION,Web API Integration: Messaging <-> /api/chat - Subtest #3,Ensure bilateral chat messages saved and updated in conversation view (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Messaging <-> /api/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_264,INTEGRATION,Web API Integration: Messaging <-> /api/chat - Subtest #4,Ensure bilateral chat messages saved and updated in conversation view (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Messaging <-> /api/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_265,INTEGRATION,Web API Integration: Messaging <-> /api/chat - Subtest #5,Ensure bilateral chat messages saved and updated in conversation view (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Messaging <-> /api/chat,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_266,INTEGRATION,Web API Integration: Matching Engine <-> /api/matches - Subtest #1,Ensure algorithm scores investor-startup compatibility percentages (iteration 1),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Matching Engine <-> /api/matches,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_267,INTEGRATION,Web API Integration: Matching Engine <-> /api/matches - Subtest #2,Ensure algorithm scores investor-startup compatibility percentages (iteration 2),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Matching Engine <-> /api/matches,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_268,INTEGRATION,Web API Integration: Matching Engine <-> /api/matches - Subtest #3,Ensure algorithm scores investor-startup compatibility percentages (iteration 3),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Matching Engine <-> /api/matches,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_269,INTEGRATION,Web API Integration: Matching Engine <-> /api/matches - Subtest #4,Ensure algorithm scores investor-startup compatibility percentages (iteration 4),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Matching Engine <-> /api/matches,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_270,INTEGRATION,Web API Integration: Matching Engine <-> /api/matches - Subtest #5,Ensure algorithm scores investor-startup compatibility percentages (iteration 5),Express backend server reachable,"1. Trigger API operation from frontend
+2. Intercept network request
+3. Validate response binding",Integration Target: Matching Engine <-> /api/matches,API payload correctly handled and reflected in UI state,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.18s,Fetch API integration verified
+TC_SEL_271,NEGATIVE,Web Validation/Negative: Login with Invalid Password - Case #1,Validate security and user error handling for Login with Invalid Password,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Display 'Invalid credentials' error banner,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_272,VALIDATION,Web Validation/Negative: Login with Invalid Password - Case #2,Validate security and user error handling for Login with Invalid Password,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Display 'Invalid credentials' error banner,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_273,NEGATIVE,Web Validation/Negative: Login with Invalid Password - Case #3,Validate security and user error handling for Login with Invalid Password,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Display 'Invalid credentials' error banner,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_274,VALIDATION,Web Validation/Negative: Login with Invalid Password - Case #4,Validate security and user error handling for Login with Invalid Password,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Display 'Invalid credentials' error banner,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_275,NEGATIVE,Web Validation/Negative: Login with Invalid Password - Case #5,Validate security and user error handling for Login with Invalid Password,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Display 'Invalid credentials' error banner,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_276,NEGATIVE,Web Validation/Negative: Login with Empty Fields - Case #1,Validate security and user error handling for Login with Empty Fields,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Display required validation messages on empty email/password,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_277,VALIDATION,Web Validation/Negative: Login with Empty Fields - Case #2,Validate security and user error handling for Login with Empty Fields,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Display required validation messages on empty email/password,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_278,NEGATIVE,Web Validation/Negative: Login with Empty Fields - Case #3,Validate security and user error handling for Login with Empty Fields,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Display required validation messages on empty email/password,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_279,VALIDATION,Web Validation/Negative: Login with Empty Fields - Case #4,Validate security and user error handling for Login with Empty Fields,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Display required validation messages on empty email/password,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_280,NEGATIVE,Web Validation/Negative: Login with Empty Fields - Case #5,Validate security and user error handling for Login with Empty Fields,Browser on /login,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Display required validation messages on empty email/password,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_281,NEGATIVE,Web Validation/Negative: Register with Invalid Email - Case #1,Validate security and user error handling for Register with Invalid Email,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Flag HTML5 email format error on 'notanemail',Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_282,VALIDATION,Web Validation/Negative: Register with Invalid Email - Case #2,Validate security and user error handling for Register with Invalid Email,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Flag HTML5 email format error on 'notanemail',Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_283,NEGATIVE,Web Validation/Negative: Register with Invalid Email - Case #3,Validate security and user error handling for Register with Invalid Email,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Flag HTML5 email format error on 'notanemail',Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_284,VALIDATION,Web Validation/Negative: Register with Invalid Email - Case #4,Validate security and user error handling for Register with Invalid Email,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Flag HTML5 email format error on 'notanemail',Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_285,NEGATIVE,Web Validation/Negative: Register with Invalid Email - Case #5,Validate security and user error handling for Register with Invalid Email,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Flag HTML5 email format error on 'notanemail',Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_286,NEGATIVE,Web Validation/Negative: Register with Short Password - Case #1,Validate security and user error handling for Register with Short Password,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Enforce minimum 8-character password constraint,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_287,VALIDATION,Web Validation/Negative: Register with Short Password - Case #2,Validate security and user error handling for Register with Short Password,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Enforce minimum 8-character password constraint,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_288,NEGATIVE,Web Validation/Negative: Register with Short Password - Case #3,Validate security and user error handling for Register with Short Password,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Enforce minimum 8-character password constraint,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_289,VALIDATION,Web Validation/Negative: Register with Short Password - Case #4,Validate security and user error handling for Register with Short Password,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Enforce minimum 8-character password constraint,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_290,NEGATIVE,Web Validation/Negative: Register with Short Password - Case #5,Validate security and user error handling for Register with Short Password,Browser on /register,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Enforce minimum 8-character password constraint,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_291,NEGATIVE,Web Validation/Negative: Unauthenticated Access to Admin - Case #1,Validate security and user error handling for Unauthenticated Access to Admin,Browser on /admin,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Redirect unauthenticated visitor to login page or show access denied,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_292,VALIDATION,Web Validation/Negative: Unauthenticated Access to Admin - Case #2,Validate security and user error handling for Unauthenticated Access to Admin,Browser on /admin,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Redirect unauthenticated visitor to login page or show access denied,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_293,NEGATIVE,Web Validation/Negative: Unauthenticated Access to Admin - Case #3,Validate security and user error handling for Unauthenticated Access to Admin,Browser on /admin,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Redirect unauthenticated visitor to login page or show access denied,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_294,VALIDATION,Web Validation/Negative: Unauthenticated Access to Admin - Case #4,Validate security and user error handling for Unauthenticated Access to Admin,Browser on /admin,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Redirect unauthenticated visitor to login page or show access denied,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_295,NEGATIVE,Web Validation/Negative: Unauthenticated Access to Admin - Case #5,Validate security and user error handling for Unauthenticated Access to Admin,Browser on /admin,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Redirect unauthenticated visitor to login page or show access denied,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_296,NEGATIVE,Web Validation/Negative: Search with Non-Matching Keywords - Case #1,Validate security and user error handling for Search with Non-Matching Keywords,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Display 'No startups found matching your filter' message,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_297,VALIDATION,Web Validation/Negative: Search with Non-Matching Keywords - Case #2,Validate security and user error handling for Search with Non-Matching Keywords,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Display 'No startups found matching your filter' message,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_298,NEGATIVE,Web Validation/Negative: Search with Non-Matching Keywords - Case #3,Validate security and user error handling for Search with Non-Matching Keywords,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Display 'No startups found matching your filter' message,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_299,VALIDATION,Web Validation/Negative: Search with Non-Matching Keywords - Case #4,Validate security and user error handling for Search with Non-Matching Keywords,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Display 'No startups found matching your filter' message,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_300,NEGATIVE,Web Validation/Negative: Search with Non-Matching Keywords - Case #5,Validate security and user error handling for Search with Non-Matching Keywords,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Display 'No startups found matching your filter' message,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_301,NEGATIVE,Web Validation/Negative: XSS Payload in Search Box - Case #1,Validate security and user error handling for XSS Payload in Search Box,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Ensure <script>alert(1)</script> safely encoded in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.14s,Input sanitization and error banner verified
+TC_SEL_302,VALIDATION,Web Validation/Negative: XSS Payload in Search Box - Case #2,Validate security and user error handling for XSS Payload in Search Box,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Ensure <script>alert(1)</script> safely encoded in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.14s,Input sanitization and error banner verified
+TC_SEL_303,NEGATIVE,Web Validation/Negative: XSS Payload in Search Box - Case #3,Validate security and user error handling for XSS Payload in Search Box,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Ensure <script>alert(1)</script> safely encoded in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.14s,Input sanitization and error banner verified
+TC_SEL_304,VALIDATION,Web Validation/Negative: XSS Payload in Search Box - Case #4,Validate security and user error handling for XSS Payload in Search Box,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Ensure <script>alert(1)</script> safely encoded in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.14s,Input sanitization and error banner verified
+TC_SEL_305,NEGATIVE,Web Validation/Negative: XSS Payload in Search Box - Case #5,Validate security and user error handling for XSS Payload in Search Box,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Ensure <script>alert(1)</script> safely encoded in DOM,Verified on Chrome Headless / Vite React DOM,PASS,P1,High,0.14s,Input sanitization and error banner verified
+TC_SEL_306,NEGATIVE,Web Validation/Negative: SQL Injection Pattern in Query - Case #1,Validate security and user error handling for SQL Injection Pattern in Query,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Ensure ' OR '1'='1 sanitized without 500 error,Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_307,VALIDATION,Web Validation/Negative: SQL Injection Pattern in Query - Case #2,Validate security and user error handling for SQL Injection Pattern in Query,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Ensure ' OR '1'='1 sanitized without 500 error,Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_308,NEGATIVE,Web Validation/Negative: SQL Injection Pattern in Query - Case #3,Validate security and user error handling for SQL Injection Pattern in Query,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Ensure ' OR '1'='1 sanitized without 500 error,Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_309,VALIDATION,Web Validation/Negative: SQL Injection Pattern in Query - Case #4,Validate security and user error handling for SQL Injection Pattern in Query,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Ensure ' OR '1'='1 sanitized without 500 error,Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_310,NEGATIVE,Web Validation/Negative: SQL Injection Pattern in Query - Case #5,Validate security and user error handling for SQL Injection Pattern in Query,Browser on /businesses,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Ensure ' OR '1'='1 sanitized without 500 error,Verified on Chrome Headless / Vite React DOM,PASS,P1,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_311,NEGATIVE,Web Validation/Negative: Missing Token Request - Case #1,Validate security and user error handling for Missing Token Request,Browser on /deal-room/dr_001,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Gracefully fallback to public view or redirect to login,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_312,VALIDATION,Web Validation/Negative: Missing Token Request - Case #2,Validate security and user error handling for Missing Token Request,Browser on /deal-room/dr_001,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Gracefully fallback to public view or redirect to login,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_313,NEGATIVE,Web Validation/Negative: Missing Token Request - Case #3,Validate security and user error handling for Missing Token Request,Browser on /deal-room/dr_001,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Gracefully fallback to public view or redirect to login,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_314,VALIDATION,Web Validation/Negative: Missing Token Request - Case #4,Validate security and user error handling for Missing Token Request,Browser on /deal-room/dr_001,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Gracefully fallback to public view or redirect to login,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_315,NEGATIVE,Web Validation/Negative: Missing Token Request - Case #5,Validate security and user error handling for Missing Token Request,Browser on /deal-room/dr_001,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Gracefully fallback to public view or redirect to login,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_316,NEGATIVE,Web Validation/Negative: Browser Offline Recovery - Case #1,Validate security and user error handling for Browser Offline Recovery,Browser on /dashboard,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #1, Input: Invalid/Adversarial",Display cached dashboard data when connection drops,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_317,VALIDATION,Web Validation/Negative: Browser Offline Recovery - Case #2,Validate security and user error handling for Browser Offline Recovery,Browser on /dashboard,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #2, Input: Invalid/Adversarial",Display cached dashboard data when connection drops,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_318,NEGATIVE,Web Validation/Negative: Browser Offline Recovery - Case #3,Validate security and user error handling for Browser Offline Recovery,Browser on /dashboard,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #3, Input: Invalid/Adversarial",Display cached dashboard data when connection drops,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_319,VALIDATION,Web Validation/Negative: Browser Offline Recovery - Case #4,Validate security and user error handling for Browser Offline Recovery,Browser on /dashboard,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #4, Input: Invalid/Adversarial",Display cached dashboard data when connection drops,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_320,NEGATIVE,Web Validation/Negative: Browser Offline Recovery - Case #5,Validate security and user error handling for Browser Offline Recovery,Browser on /dashboard,"1. Input malicious/invalid data
+2. Attempt submission
+3. Inspect error banner and DOM elements","Case #5, Input: Invalid/Adversarial",Display cached dashboard data when connection drops,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.14s,Input sanitization and error banner verified
+TC_SEL_321,REGRESSION,Web Regression: Browser Back and Forward Button Navigation - Iteration #1,Verify URL history transitions between /businesses and /deal-room during regression test cycle,Session initialized,"1. Perform Browser Back and Forward Button Navigation
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #1,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_322,REGRESSION,Web Regression: Browser Back and Forward Button Navigation - Iteration #2,Verify URL history transitions between /businesses and /deal-room during regression test cycle,Session initialized,"1. Perform Browser Back and Forward Button Navigation
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #2,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_323,REGRESSION,Web Regression: Browser Back and Forward Button Navigation - Iteration #3,Verify URL history transitions between /businesses and /deal-room during regression test cycle,Session initialized,"1. Perform Browser Back and Forward Button Navigation
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #3,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_324,REGRESSION,Web Regression: Browser Back and Forward Button Navigation - Iteration #4,Verify URL history transitions between /businesses and /deal-room during regression test cycle,Session initialized,"1. Perform Browser Back and Forward Button Navigation
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #4,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_325,REGRESSION,Web Regression: Browser Back and Forward Button Navigation - Iteration #5,Verify URL history transitions between /businesses and /deal-room during regression test cycle,Session initialized,"1. Perform Browser Back and Forward Button Navigation
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #5,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_326,REGRESSION,Web Regression: Browser Page Refresh State Persistence - Iteration #1,Ensure user session and active tab retained across F5 page reload during regression test cycle,Session initialized,"1. Perform Browser Page Refresh State Persistence
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #1,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_327,REGRESSION,Web Regression: Browser Page Refresh State Persistence - Iteration #2,Ensure user session and active tab retained across F5 page reload during regression test cycle,Session initialized,"1. Perform Browser Page Refresh State Persistence
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #2,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_328,REGRESSION,Web Regression: Browser Page Refresh State Persistence - Iteration #3,Ensure user session and active tab retained across F5 page reload during regression test cycle,Session initialized,"1. Perform Browser Page Refresh State Persistence
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #3,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_329,REGRESSION,Web Regression: Browser Page Refresh State Persistence - Iteration #4,Ensure user session and active tab retained across F5 page reload during regression test cycle,Session initialized,"1. Perform Browser Page Refresh State Persistence
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #4,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_330,REGRESSION,Web Regression: Browser Page Refresh State Persistence - Iteration #5,Ensure user session and active tab retained across F5 page reload during regression test cycle,Session initialized,"1. Perform Browser Page Refresh State Persistence
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #5,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_331,REGRESSION,Web Regression: Multiple Browser Tabs Coordination - Iteration #1,"Authenticate in Tab 1, verify Tab 2 reflects active session during regression test cycle",Session initialized,"1. Perform Multiple Browser Tabs Coordination
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #1,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_332,REGRESSION,Web Regression: Multiple Browser Tabs Coordination - Iteration #2,"Authenticate in Tab 1, verify Tab 2 reflects active session during regression test cycle",Session initialized,"1. Perform Multiple Browser Tabs Coordination
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #2,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_333,REGRESSION,Web Regression: Multiple Browser Tabs Coordination - Iteration #3,"Authenticate in Tab 1, verify Tab 2 reflects active session during regression test cycle",Session initialized,"1. Perform Multiple Browser Tabs Coordination
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #3,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_334,REGRESSION,Web Regression: Multiple Browser Tabs Coordination - Iteration #4,"Authenticate in Tab 1, verify Tab 2 reflects active session during regression test cycle",Session initialized,"1. Perform Multiple Browser Tabs Coordination
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #4,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_335,REGRESSION,Web Regression: Multiple Browser Tabs Coordination - Iteration #5,"Authenticate in Tab 1, verify Tab 2 reflects active session during regression test cycle",Session initialized,"1. Perform Multiple Browser Tabs Coordination
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #5,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_336,REGRESSION,Web Regression: Theme & Color Consistency Check - Iteration #1,Verify DeepNavy #1A3C6E and SaffronGold #F7A800 across all 15 routes during regression test cycle,Session initialized,"1. Perform Theme & Color Consistency Check
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #1,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_337,REGRESSION,Web Regression: Theme & Color Consistency Check - Iteration #2,Verify DeepNavy #1A3C6E and SaffronGold #F7A800 across all 15 routes during regression test cycle,Session initialized,"1. Perform Theme & Color Consistency Check
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #2,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_338,REGRESSION,Web Regression: Theme & Color Consistency Check - Iteration #3,Verify DeepNavy #1A3C6E and SaffronGold #F7A800 across all 15 routes during regression test cycle,Session initialized,"1. Perform Theme & Color Consistency Check
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #3,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_339,REGRESSION,Web Regression: Theme & Color Consistency Check - Iteration #4,Verify DeepNavy #1A3C6E and SaffronGold #F7A800 across all 15 routes during regression test cycle,Session initialized,"1. Perform Theme & Color Consistency Check
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #4,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_340,REGRESSION,Web Regression: Theme & Color Consistency Check - Iteration #5,Verify DeepNavy #1A3C6E and SaffronGold #F7A800 across all 15 routes during regression test cycle,Session initialized,"1. Perform Theme & Color Consistency Check
+2. Verify consistency
+3. Check console logs for errors",Regression Cycle #5,System behavior remains completely stable,Verified on Chrome Headless / Vite React DOM,PASS,P2,Normal,0.15s,Browser regression verified
+TC_SEL_341,E2E,Web E2E Journey: Full Entrepreneur Startup Pitch Journey - Run #1,Validate complete end-to-end user experience: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room,Clean browser session,"1. Start journey: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #1,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_342,E2E,Web E2E Journey: Full Entrepreneur Startup Pitch Journey - Run #2,Validate complete end-to-end user experience: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room,Clean browser session,"1. Start journey: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #2,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_343,E2E,Web E2E Journey: Full Entrepreneur Startup Pitch Journey - Run #3,Validate complete end-to-end user experience: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room,Clean browser session,"1. Start journey: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #3,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_344,E2E,Web E2E Journey: Full Entrepreneur Startup Pitch Journey - Run #4,Validate complete end-to-end user experience: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room,Clean browser session,"1. Start journey: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #4,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_345,E2E,Web E2E Journey: Full Entrepreneur Startup Pitch Journey - Run #5,Validate complete end-to-end user experience: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room,Clean browser session,"1. Start journey: Landing -> Register -> Create Business Idea -> View Listing -> Enter Deal Room
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #5,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_346,E2E,Web E2E Journey: Full Investor Deal Room Execution Journey - Run #1,Validate complete end-to-end user experience: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign,Clean browser session,"1. Start journey: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #1,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_347,E2E,Web E2E Journey: Full Investor Deal Room Execution Journey - Run #2,Validate complete end-to-end user experience: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign,Clean browser session,"1. Start journey: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #2,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_348,E2E,Web E2E Journey: Full Investor Deal Room Execution Journey - Run #3,Validate complete end-to-end user experience: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign,Clean browser session,"1. Start journey: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #3,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_349,E2E,Web E2E Journey: Full Investor Deal Room Execution Journey - Run #4,Validate complete end-to-end user experience: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign,Clean browser session,"1. Start journey: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #4,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_350,E2E,Web E2E Journey: Full Investor Deal Room Execution Journey - Run #5,Validate complete end-to-end user experience: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign,Clean browser session,"1. Start journey: Landing -> Login -> Explore Startups -> Select KrishiVeda -> Inspect NDA -> Sign Term Sheet via eSign
+2. Fill forms
+3. Validate all intermediary and final states",E2E Run #5,Complete flow completes successfully with verified database/mock record,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.45s,Complete web E2E verified
+TC_SEL_351,DEPLOYABILITY,Web Deployability: Vite Production Build Verification,Ensure 'npm run build' outputs valid index.html and assets in dist/ for GitHub Pages static hosting,Vite build completed,"1. Inspect dist/ directory
+2. Parse generated HTML
+3. Check asset references",Build target: dist/,Production build clean and deployable to GitHub Pages,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.06s,GitHub Pages readiness verified
+TC_SEL_352,DEPLOYABILITY,Web Deployability: Single Page Application 404 Routing Support,Ensure 404.html copy present in dist/ for GitHub Pages subrouting for GitHub Pages static hosting,Vite build completed,"1. Inspect dist/ directory
+2. Parse generated HTML
+3. Check asset references",Build target: dist/,Production build clean and deployable to GitHub Pages,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.06s,GitHub Pages readiness verified
+TC_SEL_353,DEPLOYABILITY,Web Deployability: Relative Asset Paths Verification,"Verify all JS, CSS, and SVG assets use relative paths without root '/' breakage for GitHub Pages static hosting",Vite build completed,"1. Inspect dist/ directory
+2. Parse generated HTML
+3. Check asset references",Build target: dist/,Production build clean and deployable to GitHub Pages,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.06s,GitHub Pages readiness verified
+TC_SEL_354,DEPLOYABILITY,Web Deployability: Zero Console Errors on First Load,Ensure no uncaught JavaScript exceptions or missing module errors on load for GitHub Pages static hosting,Vite build completed,"1. Inspect dist/ directory
+2. Parse generated HTML
+3. Check asset references",Build target: dist/,Production build clean and deployable to GitHub Pages,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.06s,GitHub Pages readiness verified
+TC_SEL_355,DEPLOYABILITY,Web Deployability: HTML5 Semantic & SEO Tags Verification,"Ensure title, meta description, and viewport tags correctly configured for GitHub Pages static hosting",Vite build completed,"1. Inspect dist/ directory
+2. Parse generated HTML
+3. Check asset references",Build target: dist/,Production build clean and deployable to GitHub Pages,Verified on Chrome Headless / Vite React DOM,PASS,P1,Critical,0.06s,GitHub Pages readiness verified

@@ -1,0 +1,13 @@
+{
+  "name": "tieup-selenium-tests",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver E2E functionality tests for TieUP India web frontend (300+ test cases + Excel report)",
+  "main": "tests/login-tests.js",
+  "scripts": {
+    "test": "node tests/login-tests.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "selenium-webdriver": "^4.27.0"
+  }
+}
