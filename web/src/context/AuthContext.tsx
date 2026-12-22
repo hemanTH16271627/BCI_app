@@ -21,10 +21,18 @@ export interface SendOtpResponse {
   warning?: string;
 }
 
+export interface AadhaarVerificationStatus {
+  verified: boolean;
+  status: 'verified' | 'unverified';
+  maskedAadhaar?: string | null;
+  verifiedAt?: string | null;
+}
+
 interface AuthContextType {
   user: User | null;
   profile: Profile | null;
   trustScore: TrustScore | null;
+  aadhaarStatus: AadhaarVerificationStatus | null;
   role: UserRole;
   isAuthenticated: boolean;
   setRole: (r: UserRole) => void;
@@ -32,6 +40,8 @@ interface AuthContextType {
   login: (identifier: string, otp?: string, otpToken?: string) => Promise<void>;
   loginWithToken: (token: string) => Promise<void>;
   register: (payload: RegisterPayload) => Promise<void>;
+  completeSessionAuth: (data: any) => void;
+  refreshAadhaarStatus: (uId?: string) => Promise<void>;
   logout: () => void;
 }
 
@@ -62,20 +72,58 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [user, setUser] = useState<User | null>(isLoggedOutOnLoad ? null : DEFAULT_USER);
   const [profile, setProfile] = useState<Profile | null>(isLoggedOutOnLoad ? null : DEFAULT_PROFILE);
   const [trustScore, setTrustScore] = useState<TrustScore | null>(isLoggedOutOnLoad ? null : DEFAULT_TRUST);
+  const [aadhaarStatus, setAadhaarStatus] = useState<AadhaarVerificationStatus | null>(
+    isLoggedOutOnLoad ? null : { verified: true, status: 'verified', maskedAadhaar: 'XXXX-XXXX-9012' }
+  );
   const [role, setRoleState] = useState<UserRole>(
     (localStorage.getItem('tieup_role') as UserRole) || 'entrepreneur'
   );
 
+  const refreshAadhaarStatus = async (uId?: string) => {
+    const targetId = uId || localStorage.getItem('tieup_user_id') || user?.id;
+    if (!targetId) return;
+    try {
+      const data = await fetchApi(`/aadhaar/verification-status?userId=${encodeURIComponent(targetId)}`);
+      if (data.success) {
+        setAadhaarStatus({
+          verified: Boolean(data.verified),
+          status: data.verified ? 'verified' : 'unverified',
+          maskedAadhaar: data.maskedAadhaar || null,
+          verifiedAt: data.verifiedAt || null
+        });
+      }
+    } catch {
+      // Keep current status
+    }
+  };
+
   const persistSession = (data: any) => {
     if (!data?.success || !data?.user) return;
     localStorage.removeItem('tieup_logged_out');
-    localStorage.setItem('tieup_token', data.token);
+    if (data.token) localStorage.setItem('tieup_token', data.token);
     localStorage.setItem('tieup_role', data.user.role);
     localStorage.setItem('tieup_user_id', data.user.id);
     setUser(data.user);
     setProfile(data.profile);
     setTrustScore(data.trustScore || { score: 25, tier: 'Basic' });
     setRoleState(data.user.role);
+
+    if (data.verificationStatus) {
+      setAadhaarStatus({
+        verified: Boolean(data.verificationStatus.verified),
+        status: data.verificationStatus.verified ? 'verified' : 'unverified',
+        maskedAadhaar: data.verificationStatus.maskedAadhaar || null,
+        verifiedAt: data.verificationStatus.verifiedAt || null
+      });
+    } else if (data.profile?.role_data) {
+      const rd = data.profile.role_data;
+      setAadhaarStatus({
+        verified: Boolean(rd.aadhaar_demo_verified),
+        status: rd.aadhaar_demo_verified ? 'verified' : 'unverified',
+        maskedAadhaar: rd.aadhaar_demo_masked || null,
+        verifiedAt: rd.aadhaar_demo_verified_at || null
+      });
+    }
   };
 
   const fetchProfile = async (uId: string) => {
@@ -86,6 +134,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setProfile(data.profile);
         setTrustScore(data.trustScore);
         if (data.user?.role) setRoleState(data.user.role);
+        const rd = data.profile?.role_data || {};
+        setAadhaarStatus({
+          verified: Boolean(rd.aadhaar_demo_verified),
+          status: rd.aadhaar_demo_verified ? 'verified' : 'unverified',
+          maskedAadhaar: rd.aadhaar_demo_masked || null,
+          verifiedAt: rd.aadhaar_demo_verified_at || null
+        });
       }
     } catch {
       // Keep current state if profile fetch fails
@@ -94,10 +149,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   useEffect(() => {
     if (isLoggedOutOnLoad) return;
-    const savedUserId = localStorage.getItem('tieup_user_id');
-    if (savedUserId) {
-      fetchProfile(savedUserId);
-    }
+    const savedUserId = localStorage.getItem('tieup_user_id') || DEFAULT_USER.id;
+    fetchProfile(savedUserId);
   }, [isLoggedOutOnLoad]);
 
   const setRole = (newRole: UserRole) => {
@@ -176,6 +229,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser(null);
     setProfile(null);
     setTrustScore(null);
+    setAadhaarStatus(null);
   };
 
   return (
@@ -184,6 +238,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         user,
         profile,
         trustScore,
+        aadhaarStatus,
         role,
         isAuthenticated: !!user,
         setRole,
@@ -191,6 +246,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         login,
         loginWithToken,
         register,
+        completeSessionAuth: persistSession,
+        refreshAadhaarStatus,
         logout
       }}
     >

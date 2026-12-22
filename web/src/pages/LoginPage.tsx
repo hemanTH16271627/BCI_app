@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { ShieldCheck, Mail, Phone, KeyRound, ArrowRight, ArrowLeft, AlertCircle, CheckCircle2, RefreshCw } from 'lucide-react';
+import { ShieldCheck, Mail, Phone, KeyRound, Fingerprint, ArrowRight, ArrowLeft, AlertCircle, CheckCircle2, RefreshCw } from 'lucide-react';
+import { AadhaarAuthPanel } from '../components/AadhaarAuthPanel';
 
 const DEMO_ACCOUNTS = [
   { label: 'Entrepreneur', email: 'manthupanuganti@gmail.com' },
@@ -11,7 +12,7 @@ const DEMO_ACCOUNTS = [
   { label: 'Admin', email: 'admin@tieup.in' }
 ];
 
-type AuthTab = 'otp' | 'token';
+type AuthTab = 'otp' | 'token' | 'aadhaar';
 
 export const LoginPage: React.FC = () => {
   const { sendOtp, login, loginWithToken } = useAuth();
@@ -85,7 +86,7 @@ export const LoginPage: React.FC = () => {
   };
 
   return (
-    <div style={{ maxWidth: '470px', margin: '2.5rem auto', width: '100%' }}>
+    <div style={{ maxWidth: authTab === 'aadhaar' ? '560px' : '470px', margin: '2.5rem auto', width: '100%' }}>
       <div className="card" style={{ padding: '2.5rem 2rem' }}>
         <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
           <div style={{ display: 'inline-flex', background: 'var(--primary-light)', padding: '12px', borderRadius: '50%', color: 'var(--primary)', marginBottom: '0.85rem' }}>
@@ -98,7 +99,7 @@ export const LoginPage: React.FC = () => {
         </div>
 
         {/* Auth Method Tabs */}
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', background: 'var(--bg-main)', padding: '0.3rem', borderRadius: 'var(--radius-md)', marginBottom: '1.35rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0.45rem', background: 'var(--bg-main)', padding: '0.3rem', borderRadius: 'var(--radius-md)', marginBottom: '1.35rem' }}>
           <button
             type="button"
             onClick={() => {
@@ -107,8 +108,8 @@ export const LoginPage: React.FC = () => {
             }}
             className="btn"
             style={{
-              padding: '0.55rem',
-              fontSize: '0.85rem',
+              padding: '0.55rem 0.4rem',
+              fontSize: '0.82rem',
               background: authTab === 'otp' ? 'var(--surface)' : 'transparent',
               color: authTab === 'otp' ? 'var(--primary)' : 'var(--text-muted)',
               boxShadow: authTab === 'otp' ? 'var(--shadow-sm)' : 'none'
@@ -119,13 +120,30 @@ export const LoginPage: React.FC = () => {
           <button
             type="button"
             onClick={() => {
+              setAuthTab('aadhaar');
+              setError(null);
+            }}
+            className="btn"
+            style={{
+              padding: '0.55rem 0.4rem',
+              fontSize: '0.82rem',
+              background: authTab === 'aadhaar' ? 'var(--surface)' : 'transparent',
+              color: authTab === 'aadhaar' ? '#C8102E' : 'var(--text-muted)',
+              boxShadow: authTab === 'aadhaar' ? 'var(--shadow-sm)' : 'none'
+            }}
+          >
+            <Fingerprint size={15} /> Aadhaar Demo
+          </button>
+          <button
+            type="button"
+            onClick={() => {
               setAuthTab('token');
               setError(null);
             }}
             className="btn"
             style={{
-              padding: '0.55rem',
-              fontSize: '0.85rem',
+              padding: '0.55rem 0.4rem',
+              fontSize: '0.82rem',
               background: authTab === 'token' ? 'var(--surface)' : 'transparent',
               color: authTab === 'token' ? 'var(--primary)' : 'var(--text-muted)',
               boxShadow: authTab === 'token' ? 'var(--shadow-sm)' : 'none'
@@ -142,7 +160,9 @@ export const LoginPage: React.FC = () => {
           </div>
         )}
 
-        {authTab === 'token' ? (
+        {authTab === 'aadhaar' ? (
+          <AadhaarAuthPanel mode="login" />
+        ) : authTab === 'token' ? (
           <form onSubmit={handleTokenLogin} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
             <div>
               <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.4rem' }}>

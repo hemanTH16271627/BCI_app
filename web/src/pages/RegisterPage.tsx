@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, Link, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { UserRole } from '../types';
-import { Building2, TrendingUp, Truck, Briefcase, AlertCircle, ShieldCheck, ArrowRight, ArrowLeft, CheckCircle2, RefreshCw } from 'lucide-react';
+import { Building2, TrendingUp, Truck, Briefcase, AlertCircle, ShieldCheck, ArrowRight, ArrowLeft, CheckCircle2, RefreshCw, Mail, Fingerprint } from 'lucide-react';
+import { AadhaarAuthPanel } from '../components/AadhaarAuthPanel';
 
 const ROLE_OPTIONS: { r: UserRole; label: string; desc: string; icon: React.ReactNode }[] = [
   { r: 'entrepreneur', label: 'Entrepreneur', desc: 'Publish business ideas & pitch investors', icon: <Building2 size={20} /> },
@@ -16,6 +17,7 @@ export const RegisterPage: React.FC = () => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
+  const [regMethod, setRegMethod] = useState<'email' | 'aadhaar'>('email');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
@@ -104,7 +106,47 @@ export const RegisterPage: React.FC = () => {
           </div>
         )}
 
-        {!otpStep ? (
+        {/* Registration Method Switcher */}
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem', background: 'var(--bg-main)', padding: '0.3rem', borderRadius: 'var(--radius-md)', marginBottom: '1.35rem' }}>
+          <button
+            type="button"
+            onClick={() => {
+              setRegMethod('email');
+              setError(null);
+            }}
+            className="btn"
+            style={{
+              padding: '0.55rem',
+              fontSize: '0.85rem',
+              background: regMethod === 'email' ? 'var(--surface)' : 'transparent',
+              color: regMethod === 'email' ? 'var(--primary)' : 'var(--text-muted)',
+              boxShadow: regMethod === 'email' ? 'var(--shadow-sm)' : 'none'
+            }}
+          >
+            <Mail size={15} /> Email OTP Registration
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setRegMethod('aadhaar');
+              setError(null);
+            }}
+            className="btn"
+            style={{
+              padding: '0.55rem',
+              fontSize: '0.85rem',
+              background: regMethod === 'aadhaar' ? 'var(--surface)' : 'transparent',
+              color: regMethod === 'aadhaar' ? '#C8102E' : 'var(--text-muted)',
+              boxShadow: regMethod === 'aadhaar' ? 'var(--shadow-sm)' : 'none'
+            }}
+          >
+            <Fingerprint size={15} /> Aadhaar Demo OTP
+          </button>
+        </div>
+
+        {regMethod === 'aadhaar' ? (
+          <AadhaarAuthPanel mode="register" defaultRole={role} />
+        ) : !otpStep ? (
           <form onSubmit={handleContinueToOtp} style={{ display: 'flex', flexDirection: 'column', gap: '1.35rem' }}>
             <div>
               <label style={{ display: 'block', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.45rem' }}>Select Ecosystem Role</label>

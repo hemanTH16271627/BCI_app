@@ -21,3 +21,25 @@ export const aiRateLimiter = rateLimit({
     error: 'AI assistant request quota exceeded. Please wait a few minutes.'
   }
 });
+
+export const aadhaarOtpSendLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutes
+  max: 25,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: {
+    success: false,
+    error: 'Too many Aadhaar demo OTP generation requests. Please wait before trying again.'
+  }
+});
+
+export const aadhaarOtpVerifyLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutes
+  max: 35,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: {
+    success: false,
+    error: 'Too many Aadhaar demo OTP verification attempts. Please try again later.'
+  }
+});

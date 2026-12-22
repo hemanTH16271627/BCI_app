@@ -171,6 +171,15 @@ function buildTestMatrix() {
       steps: 'Load /dashboard, click Logout button, verify redirect to /login',
       expected: 'Navigates to /login and Navbar shows Login and Register buttons',
       type: 'core_logout_flow'
+    },
+    {
+      module: 'Auth - Aadhaar Demo',
+      category: 'Simulated Aadhaar E2E',
+      title: 'Aadhaar Demo login sends OTP, displays 6 OTP boxes & verifies to Dashboard',
+      roleViewport: 'Entrepreneur / Desktop 1440x900',
+      steps: 'Open /login, click Aadhaar Demo tab, fill 123456789012, accept consent, click Send OTP, auto-fill demo OTP, verify redirect to /dashboard',
+      expected: 'Masked Aadhaar XXXX-XXXX-9012 shown, 6 OTP boxes verified, redirects to /dashboard with VERIFIED status',
+      type: 'core_aadhaar_login_e2e'
     }
   ];
 
@@ -369,6 +378,27 @@ async function runSingleCase(driver, tc, routeCache) {
         throw new Error('Navbar Login/Register buttons missing after logout');
       }
       tc.actual = 'Logout cleared session, redirected to /login, Navbar shows Login & Register';
+      tc.status = 'PASS';
+    } else if (tc.type === 'core_aadhaar_login_e2e') {
+      await driver.get(`${BASE_URL}/login`);
+      const tabBtn = await driver.wait(until.elementLocated(By.xpath("//button[contains(., 'Aadhaar Demo')]")), 8000);
+      await tabBtn.click();
+      await driver.wait(until.elementLocated(By.xpath("//*[contains(text(), 'Demo Aadhaar Authentication')]")), 8000);
+      const fillBtn = await driver.findElement(By.xpath("//button[contains(., 'Use 1234 5678 9012')]"));
+      await fillBtn.click();
+      const consentCheckbox = await driver.findElement(By.css('form input[type="checkbox"]'));
+      await consentCheckbox.click();
+      await driver.findElement(By.xpath("//button[contains(., 'Send OTP')]")).click();
+      await driver.wait(until.elementLocated(By.xpath("//*[contains(., 'XXXX-XXXX-9012')]")), 8000);
+      const autoFillBtn = await driver.wait(until.elementLocated(By.xpath("//button[contains(., 'Auto-fill Demo OTP')]")), 8000);
+      await autoFillBtn.click();
+      await driver.findElement(By.xpath("//button[contains(., 'Verify OTP')]")).click();
+      await driver.wait(until.urlContains('/dashboard'), 10000);
+      const dashText = await driver.findElement(By.id('root')).getText();
+      if (!dashText.includes('HEMANTH PANUGANTI')) {
+        throw new Error('Dashboard did not render HEMANTH PANUGANTI after Aadhaar Demo verify');
+      }
+      tc.actual = 'Simulated Aadhaar OTP verified XXXX-XXXX-9012 and redirected to /dashboard as HEMANTH PANUGANTI';
       tc.status = 'PASS';
     } else if (tc.type === 'route_matrix') {
       const navKey = `${tc.viewport.width}x${tc.viewport.height}:${tc.routePath}`;

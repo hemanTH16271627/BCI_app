@@ -12,7 +12,7 @@ import { Building2, TrendingUp, Truck, Briefcase, ShieldCheck, Plus, CheckCircle
 import { Link } from 'react-router-dom';
 
 export const DashboardPage: React.FC = () => {
-  const { role, profile, trustScore } = useAuth();
+  const { role, profile, trustScore, aadhaarStatus } = useAuth();
   const [businesses, setBusinesses] = useState<BusinessIdea[]>([]);
   const [matches, setMatches] = useState<MatchItem[]>([]);
   const [resources, setResources] = useState<ResourceListing[]>([]);
@@ -57,9 +57,25 @@ export const DashboardPage: React.FC = () => {
               style={{ width: '64px', height: '64px', borderRadius: '50%', objectFit: 'cover', border: '3px solid var(--accent)' }}
             />
             <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.25rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.25rem', flexWrap: 'wrap' }}>
                 <h1 style={{ fontSize: '1.6rem', fontWeight: 800 }}>Welcome, {profile?.name}</h1>
                 <TrustBadge score={trustScore?.score} tier={trustScore?.tier} />
+                <Link
+                  to="/aadhaar-auth"
+                  style={{
+                    fontSize: '0.74rem',
+                    fontWeight: 700,
+                    padding: '3px 10px',
+                    borderRadius: '999px',
+                    background: aadhaarStatus?.verified ? 'rgba(34,197,94,0.2)' : 'rgba(239,68,68,0.25)',
+                    color: aadhaarStatus?.verified ? '#86EFAC' : '#FECACA',
+                    border: `1px solid ${aadhaarStatus?.verified ? '#4ADE80' : '#F87171'}`
+                  }}
+                >
+                  {aadhaarStatus?.verified
+                    ? `Aadhaar Demo: VERIFIED (${aadhaarStatus.maskedAadhaar || 'XXXX-XXXX-XXXX'})`
+                    : 'Aadhaar Demo: UNVERIFIED (Verify)'}
+                </Link>
               </div>
               <p style={{ color: '#D1D5DB', fontSize: '0.9rem' }}>
                 Role: <strong style={{ color: 'var(--accent)', textTransform: 'uppercase' }}>{role}</strong> • {profile?.location}

@@ -116,7 +116,7 @@ export const Navbar: React.FC = () => {
               </div>
 
               {/* Profile & Trust Score Pill */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+              <Link to="/settings" title="View Profile & Aadhaar Verification Status" style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', color: 'inherit' }}>
                 <img
                   src={profile?.photo_url || 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde'}
                   alt={profile?.name || 'User'}
@@ -126,7 +126,7 @@ export const Navbar: React.FC = () => {
                   <span style={{ fontSize: '0.85rem', fontWeight: 700 }}>{profile?.name || 'User'}</span>
                   <TrustBadge score={trustScore?.score} tier={trustScore?.tier} />
                 </div>
-              </div>
+              </Link>
 
               <button
                 type="button"

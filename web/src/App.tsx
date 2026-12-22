@@ -21,6 +21,7 @@ import { AIAssistantPage } from './pages/AIAssistantPage';
 import { VerificationPage } from './pages/VerificationPage';
 import { AdminPage } from './pages/AdminPage';
 import { SettingsPage } from './pages/SettingsPage';
+import { AadhaarAuthPage } from './pages/AadhaarAuthPage';
 
 export const App: React.FC = () => {
   const [isAiOpen, setIsAiOpen] = useState(false);
@@ -47,6 +48,7 @@ export const App: React.FC = () => {
               <Route path="/verification" element={<VerificationPage />} />
               <Route path="/admin" element={<AdminPage />} />
               <Route path="/settings" element={<SettingsPage />} />
+              <Route path="/aadhaar-auth" element={<AadhaarAuthPage />} />
             </Routes>
           </main>
           <Footer />

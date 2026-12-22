@@ -13,10 +13,10 @@ import {
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { WebView } from 'react-native-webview';
+import { AadhaarAuthScreen } from './src/AadhaarAuthScreen';
 
 const TieUpWebView = WebView as unknown as React.ComponentType<any>;
-
-const FALLBACK_LAN_URL = 'http://10.85.140.85:3000';
+const FALLBACK_LAN_URL = 'http://10.252.105.85:3000';
 
 function resolveDefaultWebAppUrl(): string {
   try {
@@ -38,6 +38,8 @@ export default function App() {
   const defaultUrl = useMemo(() => resolveDefaultWebAppUrl(), []);
   const [url, setUrl] = useState(defaultUrl);
   const [draftUrl, setDraftUrl] = useState(defaultUrl);
+  const [screenMode, setScreenMode] = useState<'webview' | 'aadhaar'>('webview');
+  const [pendingSessionScript, setPendingSessionScript] = useState<string | null>(null);
   const [canGoBack, setCanGoBack] = useState(false);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -47,6 +49,10 @@ export default function App() {
   useEffect(() => {
     if (Platform.OS !== 'android') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      if (screenMode === 'aadhaar') {
+        setScreenMode('webview');
+        return true;
+      }
       if (canGoBack && webViewRef.current) {
         webViewRef.current.goBack();
         return true;
@@ -54,7 +60,7 @@ export default function App() {
       return false;
     });
     return () => sub.remove();
-  }, [canGoBack]);
+  }, [canGoBack, screenMode]);
 
   const applyCustomUrl = () => {
     const cleaned = draftUrl.trim();
@@ -64,6 +70,22 @@ export default function App() {
     setLoading(true);
     setUrl(normalized);
     setShowUrlBar(false);
+  };
+
+  const handleNativeAadhaarSuccess = (authPayload: { token: string; user: any }) => {
+    const script = `
+      try {
+        localStorage.removeItem('tieup_logged_out');
+        localStorage.setItem('tieup_token', ${JSON.stringify(authPayload.token)});
+        localStorage.setItem('tieup_role', ${JSON.stringify(authPayload.user.role)});
+        localStorage.setItem('tieup_user_id', ${JSON.stringify(authPayload.user.id)});
+      } catch (e) {}
+      true;
+    `;
+    const baseOrigin = url.replace(/\/(login|register|dashboard|aadhaar-auth).*$/i, '').replace(/\/+$/, '');
+    setPendingSessionScript(script);
+    setUrl(`${baseOrigin}/dashboard`);
+    setScreenMode('webview');
   };
 
   return (
@@ -79,6 +101,14 @@ export default function App() {
             </View>
           </View>
           <View style={styles.headerActions}>
+            <Pressable
+              onPress={() => setScreenMode(m => (m === 'aadhaar' ? 'webview' : 'aadhaar'))}
+              style={[styles.headerBtn, screenMode === 'aadhaar' && styles.headerBtnAadhaar]}
+            >
+              <Text style={[styles.headerBtnText, screenMode === 'aadhaar' && { color: '#FFFFFF' }]}>
+                {screenMode === 'aadhaar' ? 'Back to App' : 'Aadhaar OTP'}
+              </Text>
+            </Pressable>
             <Pressable onPress={() => setShowUrlBar(v => !v)} style={styles.headerBtn}>
               <Text style={styles.headerBtnText}>{showUrlBar ? 'Close' : 'Server'}</Text>
             </Pressable>
@@ -102,7 +132,7 @@ export default function App() {
               autoCapitalize="none"
               autoCorrect={false}
               keyboardType="url"
-              placeholder="http://10.85.140.85:3000"
+              placeholder="http://10.252.105.85:3000"
               style={styles.urlInput}
             />
             <Pressable onPress={applyCustomUrl} style={styles.goBtn}>
@@ -111,57 +141,69 @@ export default function App() {
           </View>
         )}
 
-        <View style={styles.webContainer}>
-          {loadError ? (
-            <View style={styles.errorCard}>
-              <Text style={styles.errorTitle}>Cannot reach TieUP Server</Text>
-              <Text style={styles.errorSubtitle}>{url}</Text>
-              <Text style={styles.errorMessage}>{loadError}</Text>
-              <Text style={styles.errorHint}>
-                Make sure your phone and laptop are on the same Wi-Fi network, or tap Server above to enter a tunnel URL.
-              </Text>
-              <Pressable
-                onPress={() => {
-                  setLoadError(null);
+        {screenMode === 'aadhaar' ? (
+          <AadhaarAuthScreen
+            apiBaseUrl={url.replace(/\/(login|register|dashboard|aadhaar-auth).*$/i, '').replace(/\/+$/, '')}
+            onAuthenticated={handleNativeAadhaarSuccess}
+            onCancel={() => setScreenMode('webview')}
+          />
+        ) : (
+          <View style={styles.webContainer}>
+            {loadError ? (
+              <View style={styles.errorCard}>
+                <Text style={styles.errorTitle}>Cannot reach TieUP Server</Text>
+                <Text style={styles.errorSubtitle}>{url}</Text>
+                <Text style={styles.errorMessage}>{loadError}</Text>
+                <Text style={styles.errorHint}>
+                  Make sure your phone and laptop are on the same Wi-Fi network, or tap Server above to enter a tunnel URL.
+                </Text>
+                <Pressable
+                  onPress={() => {
+                    setLoadError(null);
+                    setLoading(true);
+                    webViewRef.current?.reload();
+                  }}
+                  style={styles.retryBtn}
+                >
+                  <Text style={styles.retryBtnText}>Retry Connection</Text>
+                </Pressable>
+              </View>
+            ) : (
+              <TieUpWebView
+                ref={webViewRef}
+                source={{ uri: url }}
+                style={styles.webview}
+                javaScriptEnabled
+                domStorageEnabled
+                sharedCookiesEnabled
+                mixedContentMode="always"
+                originWhitelist={['*']}
+                pullToRefreshEnabled
+                injectedJavaScriptBeforeContentLoaded={pendingSessionScript || undefined}
+                onLoadStart={() => {
                   setLoading(true);
-                  webViewRef.current?.reload();
+                  setLoadError(null);
                 }}
-                style={styles.retryBtn}
-              >
-                <Text style={styles.retryBtnText}>Retry Connection</Text>
-              </Pressable>
-            </View>
-          ) : (
-            <TieUpWebView
-              ref={webViewRef}
-              source={{ uri: url }}
-              style={styles.webview}
-              javaScriptEnabled
-              domStorageEnabled
-              sharedCookiesEnabled
-              mixedContentMode="always"
-              originWhitelist={['*']}
-              pullToRefreshEnabled
-              onLoadStart={() => {
-                setLoading(true);
-                setLoadError(null);
-              }}
-              onLoadEnd={() => setLoading(false)}
-              onError={(e: any) => {
-                setLoading(false);
-                setLoadError(e.nativeEvent.description || 'Connection failed');
-              }}
-              onNavigationStateChange={(navState: any) => setCanGoBack(Boolean(navState.canGoBack))}
-            />
-          )}
+                onLoadEnd={() => {
+                  setLoading(false);
+                  if (pendingSessionScript) setPendingSessionScript(null);
+                }}
+                onError={(e: any) => {
+                  setLoading(false);
+                  setLoadError(e.nativeEvent.description || 'Connection failed');
+                }}
+                onNavigationStateChange={(navState: any) => setCanGoBack(Boolean(navState.canGoBack))}
+              />
+            )}
 
-          {loading && !loadError && (
-            <View style={styles.loadingOverlay} pointerEvents="none">
-              <ActivityIndicator size="large" color="#1A3C6E" />
-              <Text style={styles.loadingText}>Loading TieUP...</Text>
-            </View>
-          )}
-        </View>
+            {loading && !loadError && (
+              <View style={styles.loadingOverlay} pointerEvents="none">
+                <ActivityIndicator size="large" color="#1A3C6E" />
+                <Text style={styles.loadingText}>Loading TieUP...</Text>
+              </View>
+            )}
+          </View>
+        )}
       </SafeAreaView>
     </SafeAreaProvider>
   );
@@ -206,15 +248,19 @@ const styles = StyleSheet.create({
   headerActions: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8
+    gap: 6
   },
   headerBtn: {
-    paddingHorizontal: 10,
+    paddingHorizontal: 9,
     paddingVertical: 6,
     borderRadius: 8,
     borderWidth: 1,
     borderColor: '#E5E7EB',
     backgroundColor: '#F8F9FC'
+  },
+  headerBtnAadhaar: {
+    backgroundColor: '#C8102E',
+    borderColor: '#C8102E'
   },
   headerBtnText: {
     fontSize: 12,

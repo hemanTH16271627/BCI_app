@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 import dotenv from 'dotenv';
 import path from 'path';
+import { hashAadhaarReference } from '../services/aadhaarService';
 
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 dotenv.config();
@@ -139,6 +140,15 @@ export async function checkSupabaseHealth(): Promise<{
 }
 
 // In-memory store fallback for instant local testing/development
+export interface ProfileItem {
+  user_id: string;
+  name: string;
+  photo_url: string;
+  location: string;
+  bio: string;
+  role_data: Record<string, any>;
+}
+
 export interface VerificationLevelItem {
   id: string;
   user_id: string;
@@ -196,7 +206,14 @@ export const memoryStore = {
       photo_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
       location: 'Bengaluru, Karnataka',
       bio: 'Founder at KrishiVeda AI. Building IoT-driven precision irrigation for Indian farmers.',
-      role_data: { education: 'B.Tech IIT Madras', experience_years: 6 }
+      role_data: {
+        education: 'B.Tech IIT Madras',
+        experience_years: 6,
+        aadhaar_demo_verified: true,
+        aadhaar_demo_masked: 'XXXX-XXXX-9012',
+        aadhaar_demo_hash: hashAadhaarReference('123456789012'),
+        aadhaar_demo_verified_at: '2026-12-22T00:00:00.000Z'
+      }
     },
     {
       user_id: '00000000-0000-0000-0000-000000000002',
@@ -230,7 +247,7 @@ export const memoryStore = {
       bio: 'Platform KYC & Dispute Administrator',
       role_data: {}
     }
-  ],
+  ] as ProfileItem[],
   verificationLevels: [
     { id: '90000000-0000-0000-0000-000000000001', user_id: '00000000-0000-0000-0000-000000000001', level: 1, status: 'verified' },
     { id: '90000000-0000-0000-0000-000000000002', user_id: '00000000-0000-0000-0000-000000000001', level: 2, status: 'verified' },

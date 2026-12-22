@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS users (
     updated_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
 );
 
--- 2. PROFILES TABLE
+-- 2. PROFILES TABLE.
 CREATE TABLE IF NOT EXISTS profiles (
     user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
     name VARCHAR(255) NOT NULL,
@@ -308,3 +308,18 @@ GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO service_role;
 GRANT ALL PRIVILEGES ON ALL FUNCTIONS IN SCHEMA public TO service_role;
 GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO authenticated;
 GRANT SELECT ON ALL TABLES IN SCHEMA public TO anon;
+
+-- 20. SIMULATED AADHAAR DEMO VERIFICATIONS (Zero plaintext Aadhaar numbers or OTPs stored)
+CREATE TABLE IF NOT EXISTS aadhaar_demo_verifications (
+    user_id UUID PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+    aadhaar_hash VARCHAR(128) UNIQUE NOT NULL,
+    masked_aadhaar VARCHAR(20) NOT NULL,
+    status VARCHAR(20) DEFAULT 'verified' CHECK (status IN ('unverified', 'verified')),
+    verified_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+    consent_accepted BOOLEAN DEFAULT TRUE
+);
+
+ALTER TABLE aadhaar_demo_verifications ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Users view own simulated aadhaar status" ON aadhaar_demo_verifications FOR ALL USING (auth.uid() = user_id);
+GRANT ALL PRIVILEGES ON TABLE aadhaar_demo_verifications TO service_role;
+GRANT SELECT, INSERT, UPDATE ON TABLE aadhaar_demo_verifications TO authenticated;

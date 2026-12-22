@@ -18,6 +18,7 @@ import chatRoutes from './routes/chat';
 import dealRoomRoutes from './routes/dealRooms';
 import aiRoutes from './routes/ai';
 import adminRoutes from './routes/admin';
+import aadhaarRoutes from './routes/aadhaar';
 
 dotenv.config();
 
@@ -57,6 +58,7 @@ app.use('/api/chat', chatRoutes);
 app.use('/api/deal-rooms', dealRoomRoutes);
 app.use('/api/ai', aiRoutes);
 app.use('/api/admin', adminRoutes);
+app.use('/api/aadhaar', aadhaarRoutes);
 
 // Global Error Handler
 app.use((err: any, req: Request, res: Response, next: any) => {
