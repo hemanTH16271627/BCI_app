@@ -140,7 +140,7 @@ export const RegisterPage: React.FC = () => {
                 <input
                   type="text"
                   required
-                  placeholder="e.g. Rajesh Kumar"
+                  placeholder="e.g. HEMANTH PANUGANTI"
                   value={name}
                   onChange={e => setName(e.target.value)}
                   style={{ width: '100%', padding: '0.75rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--surface-border)' }}

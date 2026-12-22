@@ -4,7 +4,7 @@ import { useAuth } from '../context/AuthContext';
 import { ShieldCheck, Mail, Phone, KeyRound, ArrowRight, ArrowLeft, AlertCircle, CheckCircle2, RefreshCw } from 'lucide-react';
 
 const DEMO_ACCOUNTS = [
-  { label: 'Entrepreneur', email: 'rajesh.kumar@agritech.in' },
+  { label: 'Entrepreneur', email: 'manthupanuganti@gmail.com' },
   { label: 'Investor', email: 'ananya.sharma@bluestarcap.in' },
   { label: 'Resource Provider', email: 'vikram.logistics@chennai.in' },
   { label: 'Job Seeker', email: 'priya.dev@techhyd.in' },
@@ -18,7 +18,7 @@ export const LoginPage: React.FC = () => {
   const navigate = useNavigate();
 
   const [authTab, setAuthTab] = useState<AuthTab>('otp');
-  const [identifier, setIdentifier] = useState('rajesh.kumar@agritech.in');
+  const [identifier, setIdentifier] = useState('manthupanuganti@gmail.com');
   const [otpStep, setOtpStep] = useState(false);
   const [otp, setOtp] = useState('');
   const [otpToken, setOtpToken] = useState('');
@@ -183,7 +183,7 @@ export const LoginPage: React.FC = () => {
                 <input
                   type="text"
                   required
-                  placeholder="you@company.com or +919876543210"
+                  placeholder="manthupanuganti@gmail.com or +919876543210"
                   value={identifier}
                   onChange={e => setIdentifier(e.target.value)}
                   style={{

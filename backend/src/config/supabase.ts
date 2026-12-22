@@ -1,6 +1,8 @@
 import { createClient } from '@supabase/supabase-js';
 import dotenv from 'dotenv';
+import path from 'path';
 
+dotenv.config({ path: path.resolve(__dirname, '../../.env') });
 dotenv.config();
 
 function normalizeSupabaseUrl(rawUrl?: string): string {
@@ -181,7 +183,7 @@ export interface ReportItem {
 
 export const memoryStore = {
   users: [
-    { id: '00000000-0000-0000-0000-000000000001', role: 'entrepreneur', email: 'rajesh.kumar@agritech.in', phone: '+919876543210' },
+    { id: '00000000-0000-0000-0000-000000000001', role: 'entrepreneur', email: 'manthupanuganti@gmail.com', phone: '+919876543210' },
     { id: '00000000-0000-0000-0000-000000000002', role: 'investor', email: 'ananya.sharma@bluestarcap.in', phone: '+919876543211' },
     { id: '00000000-0000-0000-0000-000000000003', role: 'resource_provider', email: 'vikram.logistics@chennai.in', phone: '+919876543212' },
     { id: '00000000-0000-0000-0000-000000000004', role: 'job_seeker', email: 'priya.dev@techhyd.in', phone: '+919876543213' },
@@ -190,7 +192,7 @@ export const memoryStore = {
   profiles: [
     {
       user_id: '00000000-0000-0000-0000-000000000001',
-      name: 'Rajesh Kumar',
+      name: 'HEMANTH PANUGANTI',
       photo_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
       location: 'Bengaluru, Karnataka',
       bio: 'Founder at KrishiVeda AI. Building IoT-driven precision irrigation for Indian farmers.',
@@ -230,15 +232,15 @@ export const memoryStore = {
     }
   ],
   verificationLevels: [
-    { id: 'v1', user_id: '00000000-0000-0000-0000-000000000001', level: 1, status: 'verified' },
-    { id: 'v2', user_id: '00000000-0000-0000-0000-000000000001', level: 2, status: 'verified' },
-    { id: 'v3', user_id: '00000000-0000-0000-0000-000000000001', level: 3, status: 'verified' },
-    { id: 'v4', user_id: '00000000-0000-0000-0000-000000000001', level: 4, status: 'verified' },
-    { id: 'v5', user_id: '00000000-0000-0000-0000-000000000002', level: 1, status: 'verified' },
-    { id: 'v6', user_id: '00000000-0000-0000-0000-000000000002', level: 2, status: 'verified' },
-    { id: 'v7', user_id: '00000000-0000-0000-0000-000000000002', level: 3, status: 'verified' },
-    { id: 'v8', user_id: '00000000-0000-0000-0000-000000000002', level: 4, status: 'verified' },
-    { id: 'v9', user_id: '00000000-0000-0000-0000-000000000002', level: 5, status: 'verified' }
+    { id: '90000000-0000-0000-0000-000000000001', user_id: '00000000-0000-0000-0000-000000000001', level: 1, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000002', user_id: '00000000-0000-0000-0000-000000000001', level: 2, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000003', user_id: '00000000-0000-0000-0000-000000000001', level: 3, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000004', user_id: '00000000-0000-0000-0000-000000000001', level: 4, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000005', user_id: '00000000-0000-0000-0000-000000000002', level: 1, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000006', user_id: '00000000-0000-0000-0000-000000000002', level: 2, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000007', user_id: '00000000-0000-0000-0000-000000000002', level: 3, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000008', user_id: '00000000-0000-0000-0000-000000000002', level: 4, status: 'verified' },
+    { id: '90000000-0000-0000-0000-000000000009', user_id: '00000000-0000-0000-0000-000000000002', level: 5, status: 'verified' }
   ] as VerificationLevelItem[],
   trustScores: [
     { user_id: '00000000-0000-0000-0000-000000000001', score: 78, tier: 'Trusted' },
@@ -357,7 +359,7 @@ export const memoryStore = {
   ],
   matches: [
     {
-      id: 'm1',
+      id: '80000000-0000-0000-0000-000000000001',
       type: 'entrepreneur_investor',
       user_a_id: '00000000-0000-0000-0000-000000000001',
       user_b_id: '00000000-0000-0000-0000-000000000002',
@@ -367,7 +369,7 @@ export const memoryStore = {
       status: 'accepted'
     },
     {
-      id: 'm2',
+      id: '80000000-0000-0000-0000-000000000002',
       type: 'entrepreneur_resource',
       user_a_id: '00000000-0000-0000-0000-000000000001',
       user_b_id: '00000000-0000-0000-0000-000000000003',
@@ -379,7 +381,7 @@ export const memoryStore = {
   ],
   conversations: [
     {
-      id: 'c1',
+      id: '40000000-0000-0000-0000-000000000001',
       type: '1:1',
       participants: ['00000000-0000-0000-0000-000000000001', '00000000-0000-0000-0000-000000000002'],
       title: 'KrishiVeda Seed Funding Discussion',
@@ -388,16 +390,16 @@ export const memoryStore = {
   ],
   messages: [
     {
-      id: 'msg1',
-      conversation_id: 'c1',
+      id: '50000000-0000-0000-0000-000000000001',
+      conversation_id: '40000000-0000-0000-0000-000000000001',
       sender_id: '00000000-0000-0000-0000-000000000002',
-      content: 'Hi Rajesh! I thoroughly reviewed KrishiVeda AI on TieUP. The solar pump IoT integration looks very promising for South India.',
+      content: 'Hi HEMANTH PANUGANTI! I thoroughly reviewed KrishiVeda AI on TieUP. The solar pump IoT integration looks very promising for South India.',
       type: 'text',
       created_at: new Date(Date.now() - 86400000).toISOString()
     },
     {
-      id: 'msg2',
-      conversation_id: 'c1',
+      id: '50000000-0000-0000-0000-000000000002',
+      conversation_id: '40000000-0000-0000-0000-000000000001',
       sender_id: '00000000-0000-0000-0000-000000000001',
       content: 'Thank you Ananya! Glad to connect. I have uploaded our pitch deck and unit economics breakdown to our TieUP Deal Room.',
       type: 'text',
@@ -406,8 +408,8 @@ export const memoryStore = {
   ],
   dealRooms: [
     {
-      id: 'dr1',
-      conversation_id: 'c1',
+      id: '60000000-0000-0000-0000-000000000001',
+      conversation_id: '40000000-0000-0000-0000-000000000001',
       business_id: '10000000-0000-0000-0000-000000000001',
       parties: ['00000000-0000-0000-0000-000000000001', '00000000-0000-0000-0000-000000000002'],
       status: 'negotiating',
@@ -425,16 +427,16 @@ export const memoryStore = {
   ],
   dealMilestones: [
     {
-      id: 'ms1',
-      deal_room_id: 'dr1',
+      id: '70000000-0000-0000-0000-000000000001',
+      deal_room_id: '60000000-0000-0000-0000-000000000001',
       title: 'Complete Third-Party Hardware Safety & IoT Certification',
       deadline: '2026-10-15',
       assigned_to: '00000000-0000-0000-0000-000000000001',
       status: 'in_progress'
     },
     {
-      id: 'ms2',
-      deal_room_id: 'dr1',
+      id: '70000000-0000-0000-0000-000000000002',
+      deal_room_id: '60000000-0000-0000-0000-000000000001',
       title: 'Legal Due Diligence & Shareholder Agreement Signoff',
       deadline: '2026-11-01',
       assigned_to: '00000000-0000-0000-0000-000000000002',

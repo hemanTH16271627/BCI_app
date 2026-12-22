@@ -13,7 +13,7 @@ router.post('/', authenticateJWT, async (req: AuthenticatedRequest, res: Respons
 
     const newDealRoom = {
       id: randomUUID(),
-      conversation_id: conversation_id || 'c1',
+      conversation_id: conversation_id || '40000000-0000-0000-0000-000000000001',
       business_id: business_id || '10000000-0000-0000-0000-000000000001',
       parties: parties || [userId, '00000000-0000-0000-0000-000000000002'],
       status: 'draft',

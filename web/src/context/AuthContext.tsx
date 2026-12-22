@@ -38,12 +38,12 @@ interface AuthContextType {
 const DEFAULT_USER: User = {
   id: '00000000-0000-0000-0000-000000000001',
   role: 'entrepreneur',
-  email: 'rajesh.kumar@agritech.in'
+  email: 'manthupanuganti@gmail.com'
 };
 
 const DEFAULT_PROFILE: Profile = {
   user_id: '00000000-0000-0000-0000-000000000001',
-  name: 'Rajesh Kumar',
+  name: 'HEMANTH PANUGANTI',
   photo_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
   location: 'Bengaluru, Karnataka',
   bio: 'Founder at KrishiVeda AI. Building IoT-driven precision irrigation for Indian farmers.'

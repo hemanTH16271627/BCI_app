@@ -72,7 +72,7 @@ function buildTestMatrix() {
       expected: 'Input value becomes rajesh.kumar@agritech.in',
       type: 'core_login_quickfill',
       demoLabel: 'Entrepreneur',
-      expectedValue: 'rajesh.kumar@agritech.in'
+      expectedValue: 'manthupanuganti@gmail.com'
     },
     {
       module: 'Auth - Login',
