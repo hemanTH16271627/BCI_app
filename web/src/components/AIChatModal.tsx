@@ -13,7 +13,7 @@ export const AIChatModal: React.FC<AIChatModalProps> = ({ isOpen, onClose }) => 
   const [messages, setMessages] = useState<{ sender: 'user' | 'ai'; text: string }[]>([
     {
       sender: 'ai',
-      text: `Hello! I am your TieUP AI Advisor powered by Anthropic Claude. How can I assist you in your role as **${role.toUpperCase()}** today?\n\n⚠️ Disclaimer: This is informational only and not financial or legal advice.`
+      text: `Hello! I am your TieUP AI ASSISTANT. How can I assist you in your role as **${role.toUpperCase()}** today?\n\n⚠️ Disclaimer: This is informational only and not financial or legal advice.`
     }
   ]);
   const [input, setInput] = useState('');
@@ -68,7 +68,7 @@ export const AIChatModal: React.FC<AIChatModalProps> = ({ isOpen, onClose }) => 
               <Bot size={20} />
             </div>
             <div>
-              <h3 style={{ fontSize: '1.05rem', fontWeight: 700 }}>TieUP Claude AI Advisor</h3>
+              <h3 style={{ fontSize: '1.05rem', fontWeight: 700 }}>TieUP AI ASSISTANT</h3>
               <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>Role Context: {role.toUpperCase()}</span>
             </div>
           </div>
@@ -112,7 +112,7 @@ export const AIChatModal: React.FC<AIChatModalProps> = ({ isOpen, onClose }) => 
           ))}
           {loading && (
             <div style={{ alignSelf: 'flex-start', background: 'var(--bg-main)', padding: '0.5rem 1rem', borderRadius: '12px', fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-              Claude is analyzing ecosystem data...
+              AI ASSISTANT is analyzing ecosystem data...
             </div>
           )}
         </div>

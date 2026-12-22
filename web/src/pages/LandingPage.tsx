@@ -119,7 +119,7 @@ export const LandingPage: React.FC = () => {
         <div className="card" style={{ background: 'var(--accent-light)', borderColor: '#FDE68A' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
             <Bot size={24} style={{ color: 'var(--accent-hover)' }} />
-            <h3 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#92400E' }}>Anthropic Claude AI Assistant</h3>
+            <h3 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#92400E' }}>AI ASSISTANT</h3>
           </div>
           <p style={{ color: '#92400E', fontSize: '0.92rem', marginBottom: '1rem', lineHeight: 1.6 }}>
             In-app AI trained on Indian business standards to evaluate pitch decks, audit due diligence risks, recommend investor matches, and optimize resource listings.

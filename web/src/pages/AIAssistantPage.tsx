@@ -35,7 +35,7 @@ export const AIAssistantPage: React.FC = () => {
             <Bot size={32} />
           </div>
           <div>
-            <h1 style={{ fontSize: '1.8rem', fontWeight: 800 }}>TieUP Anthropic Claude AI Assistant</h1>
+            <h1 style={{ fontSize: '1.8rem', fontWeight: 800 }}>TieUP AI ASSISTANT</h1>
             <p style={{ color: '#D1D5DB', fontSize: '0.9rem' }}>
               Tailored ecosystem intelligence for {role.toUpperCase()} users across India.
             </p>
@@ -76,7 +76,7 @@ export const AIAssistantPage: React.FC = () => {
             style={{ flex: 1, padding: '0.85rem', borderRadius: 'var(--radius-md)', border: '1px solid var(--surface-border)', fontSize: '0.92rem', fontFamily: 'var(--font-main)' }}
           />
           <button className="btn btn-accent" onClick={() => handleAsk()} disabled={loading} style={{ alignSelf: 'flex-end', padding: '0.85rem 1.5rem' }}>
-            {loading ? 'Thinking...' : 'Ask Claude AI'}
+            {loading ? 'Thinking...' : 'Ask AI ASSISTANT'}
           </button>
         </div>
 

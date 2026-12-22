@@ -32,7 +32,7 @@ interface TieUpApiService {
     @GET("verification/status/{userId}")
     suspend fun getVerificationStatus(@Path("userId") userId: String): Response<VerificationStatusResponse>
 
-    // Claude AI Advisor
+    // AI ASSISTANT
     @POST("ai/chat")
     suspend fun askAiChat(@Body request: AiChatRequest): Response<AiChatResponse>
 }

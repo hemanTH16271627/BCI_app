@@ -46,7 +46,7 @@ fun AIAssistantScreen(repository: TieUpRepository = remember { TieUpRepository()
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("TieUP Claude AI Advisor", color = Color.White, fontWeight = FontWeight.Bold) },
+                title = { Text("TieUP AI ASSISTANT", color = Color.White, fontWeight = FontWeight.Bold) },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = DeepNavy)
             )
         }
@@ -122,9 +122,9 @@ fun AIAssistantScreen(repository: TieUpRepository = remember { TieUpRepository()
                 if (isThinking) {
                     CircularProgressIndicator(modifier = Modifier.size(20.dp), color = DeepNavy, strokeWidth = 2.dp)
                     Spacer(modifier = Modifier.width(8.dp))
-                    Text("Consulting Claude AI...", color = DeepNavy, fontWeight = FontWeight.Bold)
+                    Text("Consulting AI ASSISTANT...", color = DeepNavy, fontWeight = FontWeight.Bold)
                 } else {
-                    Text("Ask Claude AI Advisor 💡", color = DeepNavy, fontWeight = FontWeight.Bold)
+                    Text("Ask AI ASSISTANT 💡", color = DeepNavy, fontWeight = FontWeight.Bold)
                 }
             }
 

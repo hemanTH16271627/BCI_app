@@ -196,7 +196,7 @@ fun HomeScreen(
                     )
                     ActionCard(
                         modifier = Modifier.weight(1f),
-                        title = "Claude AI",
+                        title = "AI ASSISTANT",
                         subtitle = "Co-founder & Pitch Advisor",
                         icon = "💡",
                         onClick = onNavigateToAi

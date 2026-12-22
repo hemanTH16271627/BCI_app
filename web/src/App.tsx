@@ -52,7 +52,7 @@ export const App: React.FC = () => {
           <Footer />
 
           {/* AI Advisor Floating Action Button */}
-          <button className="ai-fab" onClick={() => setIsAiOpen(true)} title="Open TieUP Claude AI Assistant">
+          <button className="ai-fab" onClick={() => setIsAiOpen(true)} title="Open TieUP AI ASSISTANT">
             <Bot size={28} />
           </button>
 
